@@ -33,6 +33,11 @@
     .contacto-flotante{position:fixed;bottom:20px;right:20px;z-index:8;display:inline-flex;align-items:center;gap:8px;background:#176f4f;color:#fff;text-decoration:none;font-weight:750;border-radius:999px;padding:12px 18px;box-shadow:0 8px 24px rgba(0,0,0,.2)}
     @media(max-width:760px){.barra-superior .envoltura{font-size:.8rem}.hero{padding:12px 0 36px}.hero-inner{min-height:590px;align-items:flex-end}.hero-copy{width:100%;padding:26px}.hero-shade{background:linear-gradient(0deg,rgba(10,32,24,.96),rgba(10,32,24,.62) 50%,rgba(10,32,24,.06) 90%)}.hero-img{object-position:40% center}.grid-servicios{grid-template-columns:repeat(2,minmax(0,1fr))}.servicio-visual{height:115px}.contacto-flotante{bottom:12px;right:12px}}
     @media(max-width:460px){.grid-servicios{grid-template-columns:1fr}.servicio-visual{height:100px}.barra-superior .envoltura{align-items:center}.barra-superior{font-size:.75rem}.nav{gap:8px}.marca{font-size:.9rem;white-space:nowrap;gap:6px}.sello{width:33px;height:33px}.links .boton{min-height:42px;padding:0 12px;font-size:.83rem;white-space:nowrap}.hero-caption{top:12px;bottom:auto}.contacto-flotante{font-size:.9rem}}
+    /* Catálogo de servicios y navegación rápida. */
+    .categorias{background:#f1f7f2;border-bottom:1px solid var(--linea)}.categorias .envoltura{display:flex;align-items:center;gap:22px;overflow-x:auto;padding:12px 0;scrollbar-width:thin}.categorias strong{color:var(--verde);white-space:nowrap}.categorias a{color:var(--verde2);white-space:nowrap;text-decoration:none;font-weight:650;font-size:.94rem}.categorias a:hover{text-decoration:underline}.categorias a:focus-visible{outline-offset:-1px}
+    .beneficios{padding:0 0 28px}.beneficios-lista{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.beneficio{padding:18px 20px;border:1px solid var(--linea);border-radius:14px;background:#fff}.beneficio strong{display:block;color:var(--verde)}.beneficio span{color:var(--suave);font-size:.92rem}.servicio-visual{height:205px}.servicio-cuerpo a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 18px;border:1px solid var(--verde);border-radius:8px}.servicio-cuerpo a:hover{background:var(--verde);color:#fff}.servicio-visual.foto{background-position:center 56%}
+    @media(max-width:760px){.beneficios-lista{grid-template-columns:1fr;gap:8px}.beneficio{padding:12px 16px}.servicio-visual{height:165px}}
+    @media(max-width:460px){.servicio-visual{height:190px}}
     @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
   </style>
 </head>
@@ -45,6 +50,7 @@
       <div class="links"><a href="#servicios">Servicios</a><a href="#proceso">Cómo cotizar</a><a class="boton" href="#cotizar">Solicitar cotización</a></div>
     </nav>
   </header>
+  <nav class="categorias" aria-label="Categorías de servicios"><div class="envoltura"><strong>Servicios</strong><a href="#servicios">Todos</a><a href="#cotizar" data-servicio="Sofá o mueble tapizado">Sofás</a><a href="#cotizar" data-servicio="Colchón">Colchones</a><a href="#cotizar" data-servicio="Sillas de comedor">Sillas</a><a href="#cotizar" data-servicio="Persianas">Persianas</a><a href="#cotizar" data-servicio="Interior de vehículo">Vehículos</a></div></nav>
   <main id="contenido">
     <div class="hero" id="inicio">
       <div class="envoltura">
@@ -62,6 +68,7 @@
       </div>
     </div>
 
+    <div class="beneficios"><div class="envoltura beneficios-lista"><div class="beneficio"><strong>Servicio a domicilio</strong><span>Cuéntanos dónde necesitas el servicio.</span></div><div class="beneficio"><strong>Cotización personalizada</strong><span>Revisamos las fotos y los detalles de tus muebles.</span></div><div class="beneficio"><strong>Atención por WhatsApp</strong><span>Consulta y envía tus fotos directamente.</span></div></div></div>
     <section class="servicios" id="servicios">
       <div class="envoltura">
         <div class="encabezado"><div class="sobrelinea">Nuestros servicios</div><h2>Encuentra el servicio que necesitas</h2><p>Selecciona un servicio y cuéntanos los detalles para preparar tu cotización. Las imágenes son ilustrativas.</p></div>
