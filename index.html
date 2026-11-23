@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#173d32">
-  <meta name="description" content="Conoce los servicios de limpieza de muebles de Shampoo Cleans y prepara tu solicitud de cotización por WhatsApp.">
+  <meta name="description" content="Conoce los servicios de limpieza, instalación y armado de Shampoo Cleans y prepara tu cotización por WhatsApp.">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Shampoo Cleans">
   <meta property="og:url" content="https://shampoo-cleans-website.jorge-597.chatgpt.site">
@@ -38,6 +38,7 @@
     .beneficios{padding:0 0 28px}.beneficios-lista{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.beneficio{padding:18px 20px;border:1px solid var(--linea);border-radius:14px;background:#fff}.beneficio strong{display:block;color:var(--verde)}.beneficio span{color:var(--suave);font-size:.92rem}.servicio-visual{height:205px}.servicio-cuerpo a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 18px;border:1px solid var(--verde);border-radius:8px}.servicio-cuerpo a:hover{background:var(--verde);color:#fff}.servicio-visual.foto{background-position:center 56%}
     @media(max-width:760px){.beneficios-lista{grid-template-columns:1fr;gap:8px}.beneficio{padding:12px 16px}.servicio-visual{height:165px}}
     @media(max-width:460px){.servicio-visual{height:190px}}
+    .admin-seccion{background:#f1f7f2}.admin-caja{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start}.admin-caja h2{color:var(--verde);font-size:2rem;margin:8px 0}.admin-caja p{color:var(--suave)}.admin-caja form{padding:24px;border:1px solid var(--linea);border-radius:18px;background:#fff}.admin-caja label{display:block;color:var(--verde);font-weight:700}.admin-caja input{width:100%;min-height:48px;margin:8px 0 14px;padding:10px;border:1px solid #cbd7cc;border-radius:10px;font:inherit}.admin-caja button{width:100%}.admin-caja [role=status]{margin:8px 0 0;color:#8a2a20}.admin-caja input:focus-visible{outline:3px solid var(--verde2)}@media(max-width:760px){.admin-caja{grid-template-columns:1fr;gap:14px}}
     @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
   </style>
 </head>
@@ -47,10 +48,10 @@
   <header>
     <nav class="nav envoltura" aria-label="Navegación principal">
       <a class="marca" href="#inicio"><span class="sello" aria-hidden="true">✦</span><span>Shampoo Cleans</span></a>
-      <div class="links"><a href="#servicios">Servicios</a><a href="#proceso">Cómo cotizar</a><a class="boton" href="#cotizar">Solicitar cotización</a></div>
+      <div class="links"><a href="#inicio">Inicio</a><a href="#servicios">Servicios</a><a href="#proceso">Cómo cotizar</a><a href="#administracion">Administración</a><a class="boton" href="#cotizar">Solicitar cotización</a></div>
     </nav>
   </header>
-  <nav class="categorias" aria-label="Categorías de servicios"><div class="envoltura"><strong>Servicios</strong><a href="#servicios">Todos</a><a href="#cotizar" data-servicio="Sofá o mueble tapizado">Sofás</a><a href="#cotizar" data-servicio="Colchón">Colchones</a><a href="#cotizar" data-servicio="Sillas de comedor">Sillas</a><a href="#cotizar" data-servicio="Persianas">Persianas</a><a href="#cotizar" data-servicio="Interior de vehículo">Vehículos</a></div></nav>
+  <nav class="categorias" aria-label="Categorías de servicios"><div class="envoltura"><strong>Servicios</strong><a href="#servicios">Todos</a><a href="#cotizar" data-servicio="Sofá o mueble tapizado">Sofás</a><a href="#cotizar" data-servicio="Colchón">Colchones</a><a href="#cotizar" data-servicio="Sillas de comedor">Sillas</a><a href="#cotizar" data-servicio="Persianas">Persianas</a><a href="#cotizar" data-servicio="Interior de vehículo">Vehículos</a><a href="#cotizar" data-servicio="Limpieza de tapetes">Tapetes</a><a href="#cotizar" data-servicio="Limpieza de cortinas">Limpieza de cortinas</a><a href="#instalaciones">Instalación y armado</a></div></nav>
   <main id="contenido">
     <div class="hero" id="inicio">
       <div class="envoltura">
@@ -60,15 +61,15 @@
           <span class="hero-caption">Imagen ilustrativa</span>
           <div class="hero-copy">
             <div class="eyebrow">Shampoo Cleans · servicio a domicilio</div>
-            <h1>Limpieza de muebles para tu hogar</h1>
-            <p>Cuéntanos qué necesitas limpiar y envíanos fotos. Te ayudaremos a preparar tu cotización por WhatsApp.</p>
+            <h1>Servicios para cuidar y organizar tu hogar</h1>
+            <p>Cuéntanos qué necesitas limpiar, instalar o armar. Te ayudaremos a preparar tu cotización por WhatsApp.</p>
             <div class="hero-actions"><a class="boton" href="#cotizar">Solicitar cotización</a><a class="boton secundario" href="#servicios">Ver servicios</a></div>
           </div>
         </div>
       </div>
     </div>
 
-    <div class="beneficios"><div class="envoltura beneficios-lista"><div class="beneficio"><strong>Servicio a domicilio</strong><span>Cuéntanos dónde necesitas el servicio.</span></div><div class="beneficio"><strong>Cotización personalizada</strong><span>Revisamos las fotos y los detalles de tus muebles.</span></div><div class="beneficio"><strong>Atención por WhatsApp</strong><span>Consulta y envía tus fotos directamente.</span></div></div></div>
+    <div class="beneficios"><div class="envoltura beneficios-lista"><div class="beneficio"><strong>Servicio a domicilio</strong><span>Cuéntanos dónde necesitas el servicio.</span></div><div class="beneficio"><strong>Cotización personalizada</strong><span>Revisamos las fotos y los detalles de tu solicitud.</span></div><div class="beneficio"><strong>Atención por WhatsApp</strong><span>Consulta y envía tus fotos directamente.</span></div></div></div>
     <section class="servicios" id="servicios">
       <div class="envoltura">
         <div class="encabezado"><div class="sobrelinea">Nuestros servicios</div><h2>Encuentra el servicio que necesitas</h2><p>Selecciona un servicio y cuéntanos los detalles para preparar tu cotización. Las imágenes son ilustrativas.</p></div>
@@ -78,16 +79,26 @@
           <article class="servicio"><div class="servicio-visual"><img src="/assets/silla-ilustrativa.jpg" alt="" loading="lazy"></div><div class="servicio-cuerpo"><h3>Sillas de comedor</h3><p>Comparte la cantidad de sillas y una foto donde se vea la tela.</p><a href="#cotizar" data-servicio="Sillas de comedor">Cotizar sillas</a></div></article>
           <article class="servicio"><div class="servicio-visual"><img src="/assets/persiana-ilustrativa.jpg" alt="" loading="lazy"></div><div class="servicio-cuerpo"><h3>Persianas</h3><p>Describe el tipo, su tamaño aproximado y el estado actual.</p><a href="#cotizar" data-servicio="Persianas">Cotizar persianas</a></div></article>
           <article class="servicio"><div class="servicio-visual"><img src="/assets/vehiculo-ilustrativo.jpg" alt="" loading="lazy"></div><div class="servicio-cuerpo"><h3>Interiores de vehículos</h3><p>Cuéntanos qué partes deseas cotizar y envía fotos de las superficies.</p><a href="#cotizar" data-servicio="Interior de vehículo">Cotizar vehículo</a></div></article>
+          <article class="servicio"><div class="servicio-visual"><img src="/assets/tapetes-ilustrativo.jpg" alt="" loading="lazy"></div><div class="servicio-cuerpo"><h3>Limpieza de tapetes</h3><p>Lavado a domicilio de tapetes removibles de fibra sintética. Indícanos las medidas y comparte fotos para cotizar.</p><details><summary>Ver condiciones del servicio</summary><p>Atención en Bogotá, en Barrios Unidos, Chapinero, Engativá, Fontibón, Puente Aranda, Suba, Teusaquillo y Usaquén. Consultar disponibilidad para las 8:00 a. m., 11:00 a. m. o 3:00 p. m.</p><p>Medidas de referencia: 120 × 140, 140 × 160 y 160 × 220 cm. Confirmamos las medidas antes de realizar el servicio; si son mayores, se revisa el costo adicional y la disponibilidad antes de continuar.</p><p>Incluye aspirado y limpieza de la superficie. No incluye alfombras fijas de pared a pared, reparación, ni tapetes de fibras naturales o delicadas como lana, seda, piel, yute o fique. Las manchas difíciles y los olores profundos pueden no desaparecer por completo.</p><p>El lavado se realiza en el domicilio. Se requiere agua limpia y acceso para el equipo; ayuda contar con un espacio amplio y ventilado. El secado estimado es de 4 a 8 horas y puede variar. Una persona debe estar presente durante la visita.</p></details><a href="#cotizar" data-servicio="Limpieza de tapetes">Cotizar tapetes</a></div></article>
+          <article class="servicio"><div class="servicio-visual"><img src="/assets/limpieza-cortinas-ilustrativo.jpg" alt="" loading="lazy"></div><div class="servicio-cuerpo"><h3>Limpieza de cortinas</h3><p>Indícanos el tipo de cortina, sus medidas y envíanos fotos para revisar tu solicitud.</p><a href="#cotizar" data-servicio="Limpieza de cortinas">Cotizar limpieza</a></div></article>
         </div>
       </div>
     </section>
+
+    <section class="servicios" id="instalaciones"><div class="envoltura"><div class="encabezado"><div class="sobrelinea">Más servicios para tu hogar</div><h2>Instalación y armado</h2><p>Elige el servicio y cuéntanos los detalles para recibir una cotización. Las imágenes son ilustrativas.</p></div><div class="grid-servicios">
+          <article class="servicio"><div class="servicio-visual"><img src="/assets/cuadros-espejos-ilustrativo.jpg" alt="" loading="lazy"></div><div class="servicio-cuerpo"><h3>Instalación de cuadros y espejos</h3><p>Cuéntanos cuántas piezas deseas instalar y comparte fotos del lugar.</p><a href="#cotizar" data-servicio="Instalación de cuadros y espejos">Cotizar instalación</a></div></article>
+          <article class="servicio"><div class="servicio-visual"><img src="/assets/estanterias-ilustrativo.jpg" alt="" loading="lazy"></div><div class="servicio-cuerpo"><h3>Estanterías y tendederos</h3><p>Describe qué deseas instalar y envíanos fotos de la pared y las piezas.</p><a href="#cotizar" data-servicio="Instalación de estanterías y tendederos">Cotizar instalación</a></div></article>
+          <article class="servicio"><div class="servicio-visual"><img src="/assets/instalacion-cortinas-ilustrativo.jpg" alt="" loading="lazy"></div><div class="servicio-cuerpo"><h3>Instalación de cortinas</h3><p>Indica cuántas cortinas deseas instalar y comparte una foto de la ventana.</p><a href="#cotizar" data-servicio="Instalación de cortinas">Cotizar instalación</a></div></article>
+          <article class="servicio"><div class="servicio-visual"><img src="/assets/armado-muebles-ilustrativo.jpg" alt="" loading="lazy"></div><div class="servicio-cuerpo"><h3>Armado de muebles</h3><p>Cuéntanos qué mueble necesitas armar y comparte fotos o detalles del producto.</p><a href="#cotizar" data-servicio="Armado de muebles">Cotizar armado</a></div></article>
+          <article class="servicio"><div class="servicio-visual"><img src="/assets/montaje-televisor-ilustrativo.jpg" alt="" loading="lazy"></div><div class="servicio-cuerpo"><h3>Montaje de televisores</h3><p>Indica el tamaño del televisor y si cuentas con el soporte para pared.</p><a href="#cotizar" data-servicio="Montaje de televisores">Cotizar montaje</a></div></article>
+        </div></div></section>
 
     <section id="proceso">
       <div class="envoltura proceso">
         <div class="encabezado"><div class="sobrelinea">Una buena cotización empieza con detalles</div><h2>Así puedes ayudarnos a revisar mejor tu solicitud.</h2><p>No necesitas conocer términos técnicos. Una descripción sencilla y unas fotos nítidas son un buen comienzo.</p></div>
         <div class="pasos">
-          <article class="paso"><div class="paso-num">1</div><div><h3>Cuéntanos qué deseas limpiar</h3><p>Incluye el tipo de mueble y la cantidad de piezas.</p></div></article>
-          <article class="paso"><div class="paso-num">2</div><div><h3>Toma fotos con buena luz</h3><p>Muestra el mueble completo y acércate a manchas, desgaste o zonas con suciedad.</p></div></article>
+          <article class="paso"><div class="paso-num">1</div><div><h3>Cuéntanos qué servicio necesitas</h3><p>Indica qué necesitas limpiar, instalar o armar y la cantidad de piezas.</p></div></article>
+          <article class="paso"><div class="paso-num">2</div><div><h3>Toma fotos con buena luz</h3><p>Muestra la pieza completa y los detalles o el lugar donde necesitas el servicio.</p></div></article>
           <article class="paso"><div class="paso-num">3</div><div><h3>Agrega ubicación y observaciones</h3><p>El barrio o municipio y cualquier detalle de acceso nos dan contexto para atenderte.</p></div></article>
         </div>
       </div>
@@ -95,7 +106,7 @@
 
     <section class="cotizador" id="cotizar">
       <div class="envoltura cotizador-grid">
-        <div class="encabezado"><div class="sobrelinea">Solicita tu cotización</div><h2>Cuéntanos qué necesitas limpiar.</h2><p>Atendemos Bogotá y sus alrededores en zonas urbanas. Completa los datos para abrir nuestro WhatsApp y adjuntar las fotos del mueble.</p><div class="nota-privacidad">Esta página no guarda los datos. Al continuar, el texto se comparte con WhatsApp para precargar el mensaje; revísalo y decide si lo envías.</div></div>
+        <div class="encabezado"><div class="sobrelinea">Solicita tu cotización</div><h2>Cuéntanos qué servicio necesitas.</h2><p>Atendemos Bogotá y sus alrededores en zonas urbanas; el servicio de tapetes tiene cobertura específica indicada en su ficha. Completa los datos para abrir nuestro WhatsApp y adjuntar fotos de las piezas o del lugar del servicio.</p><div class="nota-privacidad">Esta página no guarda los datos. Al continuar, el texto se comparte con WhatsApp para precargar el mensaje; revísalo y decide si lo envías.</div></div>
         <form class="formulario" id="formCotizacion">
           <label for="nombre">¿Cómo te llamas?</label><input id="nombre" name="nombre" autocomplete="name" maxlength="100" required>
           <fieldset class="servicios-elegidos" aria-describedby="ayudaServicios">
@@ -106,17 +117,24 @@
               <label class="opcion-servicio"><input type="checkbox" name="servicio" value="Sillas de comedor"><span>Sillas de comedor</span></label>
               <label class="opcion-servicio"><input type="checkbox" name="servicio" value="Persianas"><span>Persianas</span></label>
               <label class="opcion-servicio"><input type="checkbox" name="servicio" value="Interior de vehículo"><span>Interior de vehículo</span></label>
-              <label class="opcion-servicio"><input type="checkbox" name="servicio" value="Otro tipo de mueble" id="otroTipo"><span>Otro tipo de mueble</span></label>
+              <label class="opcion-servicio"><input type="checkbox" name="servicio" value="Limpieza de tapetes"><span>Limpieza de tapetes</span></label>
+              <label class="opcion-servicio"><input type="checkbox" name="servicio" value="Limpieza de cortinas"><span>Limpieza de cortinas</span></label>
+              <label class="opcion-servicio"><input type="checkbox" name="servicio" value="Instalación de cuadros y espejos"><span>Instalación de cuadros y espejos</span></label>
+              <label class="opcion-servicio"><input type="checkbox" name="servicio" value="Instalación de estanterías y tendederos"><span>Estanterías y tendederos</span></label>
+              <label class="opcion-servicio"><input type="checkbox" name="servicio" value="Instalación de cortinas"><span>Instalación de cortinas</span></label>
+              <label class="opcion-servicio"><input type="checkbox" name="servicio" value="Armado de muebles"><span>Armado de muebles</span></label>
+              <label class="opcion-servicio"><input type="checkbox" name="servicio" value="Montaje de televisores"><span>Montaje de televisores</span></label>
+              <label class="opcion-servicio"><input type="checkbox" name="servicio" value="Otro tipo de mueble" id="otroTipo"><span>Otro servicio</span></label>
             </div>
             <div class="otro-servicio" id="otroServicio" hidden>
-              <label for="otroDetalle">¿Qué otro mueble o servicio?</label>
+              <label for="otroDetalle">¿Qué otro servicio necesitas?</label>
               <input id="otroDetalle" name="otro_detalle" maxlength="100" placeholder="Descríbelo brevemente">
             </div>
             <p class="ayuda" id="ayudaServicios">Selecciona al menos uno. Si necesitas cotizar varios, marca todos los que correspondan.</p>
           </fieldset>
           <label for="ubicacion">Barrio o municipio <span style="font-weight:400;color:#5d6b63">(opcional)</span></label><input id="ubicacion" name="ubicacion" autocomplete="address-level2" maxlength="100" placeholder="Tu barrio o municipio">
           <label for="detalle">Cantidad y detalles</label><textarea id="detalle" name="detalle" maxlength="800" placeholder="Ej.: sofá de 3 puestos, tela clara, manchas en el asiento"></textarea>
-          <p class="ayuda">Para completar la solicitud, adjunta por WhatsApp fotos del mueble completo y de los detalles o manchas.</p>
+          <p class="ayuda">Para completar la solicitud, adjunta por WhatsApp fotos de las piezas y de los detalles o del lugar del servicio.</p>
           <button class="boton boton-enviar" type="submit">Continuar en WhatsApp</button>
           <p class="estado" id="estado" role="status" aria-live="polite"></p>
           <div class="mensaje-preparado" id="mensajePreparado" hidden>
@@ -134,20 +152,33 @@
       <div class="envoltura">
         <div class="encabezado"><div class="sobrelinea">Antes de escribirnos</div><h2>Preguntas frecuentes</h2></div>
         <div class="faq-lista">
-          <details><summary>¿Qué fotos debería enviar?</summary><p>Una foto del mueble completo y otras cercanas a las manchas o zonas que te preocupan. Procura usar buena luz y mostrar el tamaño o la cantidad de piezas.</p></details>
-          <details><summary>¿Qué información incluyo para cotizar?</summary><p>El servicio que buscas, la cantidad de muebles, el material si lo conoces, los detalles visibles y tu barrio o municipio. Puedes describirlo con palabras sencillas.</p></details>
-          <details><summary>¿En qué zonas prestan el servicio?</summary><p>Atendemos Bogotá y sus alrededores en zonas urbanas. No prestamos servicio en fincas. Cuéntanos tu ubicación para confirmar la cobertura.</p></details>
+          <details><summary>¿Qué fotos debería enviar?</summary><p>Una foto de la pieza completa y otras de sus detalles o del lugar donde necesitas el servicio. Procura usar buena luz y mostrar el tamaño o la cantidad de piezas.</p></details>
+          <details><summary>¿Qué información incluyo para cotizar?</summary><p>El servicio que buscas, la cantidad de piezas, sus medidas si las conoces, los detalles y tu barrio o municipio. Puedes describirlo con palabras sencillas.</p></details>
+          <details><summary>¿En qué zonas prestan el servicio?</summary><p>Atendemos Bogotá y sus alrededores en zonas urbanas; no prestamos servicio en fincas. La limpieza de tapetes tiene cobertura específica en Bogotá, indicada en su ficha. Cuéntanos tu ubicación para confirmarla.</p></details>
           <details><summary>¿Cómo envío la solicitud?</summary><p>Completa el formulario para preparar un mensaje. Se abrirá el WhatsApp de Shampoo Cleans para que revises el texto y adjuntes las fotos antes de enviarlo.</p></details>
           <details><summary>¿La solicitud queda guardada en esta página?</summary><p>No. Al continuar, WhatsApp recibe el texto para precargar el mensaje. Revisa el destinatario y decide si lo envías; esta página no guarda la solicitud.</p></details>
         </div>
       </div>
     </section>
 
-    <div class="cierre"><div class="envoltura cierre-inner"><h2>¿Listo para contarnos qué necesitas limpiar?</h2><a class="boton" href="#cotizar">Preparar cotización</a></div></div>
+    <section id="administracion" class="admin-seccion"><div class="envoltura"><div class="admin-caja"><div><div class="sobrelinea">Acceso para el equipo</div><h2>Administración</h2><p>Abre tu sistema Shampoo Cleans AI desde cualquier lugar. Usa la dirección externa que aparece en la sección Hoy cuando inicias la aplicación con acceso desde la calle.</p><p>La dirección puede cambiar al reiniciar el túnel. El inicio de sesión se realiza en tu sistema y esta página no guarda tu contraseña.</p></div><form id="formAdmin"><label for="direccionAdmin">Dirección externa de administración</label><input id="direccionAdmin" type="url" required placeholder="https://...trycloudflare.com" autocomplete="off"><button class="boton" type="submit">Entrar a administración</button><p id="estadoAdmin" role="status" aria-live="polite"></p></form></div></div></section>
+    <div class="cierre"><div class="envoltura cierre-inner"><h2>¿Listo para contarnos qué servicio necesitas?</h2><a class="boton" href="#cotizar">Preparar cotización</a></div></div>
   </main>
   <a class="contacto-flotante" href="https://wa.me/573238000613" target="_blank" rel="noopener noreferrer" aria-label="Escribir por WhatsApp a Shampoo Cleans">WhatsApp</a>
-  <footer><div class="envoltura footer-inner"><p><strong>Shampoo Cleans</strong> · Limpieza de muebles y textiles.</p><p>WhatsApp: <a href="https://wa.me/573238000613" target="_blank" rel="noopener noreferrer">+57 323 800 0613</a><br>Bogotá y alrededores · zonas urbanas</p></div></footer>
+  <footer><div class="envoltura footer-inner"><p><strong>Shampoo Cleans</strong> · Limpieza, instalación y armado para tu hogar. <a href="#administracion">Administración</a></p><p>WhatsApp: <a href="https://wa.me/573238000613" target="_blank" rel="noopener noreferrer">+57 323 800 0613</a><br>Bogotá y alrededores · zonas urbanas</p></div></footer>
   <script>
+    document.getElementById("formAdmin").addEventListener("submit", event => {
+      event.preventDefault();
+      const mensaje = document.getElementById("estadoAdmin");
+      try {
+        const direccion = new URL(document.getElementById("direccionAdmin").value.trim());
+        if (direccion.protocol !== "https:" || !direccion.hostname.endsWith(".trycloudflare.com") || direccion.username || direccion.password || direccion.port) throw new Error();
+        window.open(direccion.origin + "/app", "_blank", "noopener,noreferrer");
+        mensaje.textContent = "Se abrirá el inicio de sesión de tu sistema. Si no se abrió, permite ventanas emergentes.";
+      } catch {
+        mensaje.textContent = "Ingresa la dirección HTTPS de Cloudflare que aparece en la sección Hoy de tu aplicación.";
+      }
+    });
     const formulario = document.getElementById("formCotizacion");
     const servicios = [...formulario.querySelectorAll('input[name="servicio"]')];
     const otroTipo = document.getElementById("otroTipo");
@@ -191,7 +222,7 @@
         `Quisiera cotizar: ${seleccionados.join(", ")}.`,
         data.get("ubicacion").trim() ? `Ubicación: ${data.get("ubicacion").trim()}.` : "",
         data.get("detalle").trim() ? `Detalles: ${data.get("detalle").trim()}` : "",
-        "Envío fotos del mueble para que puedan revisar sus detalles."
+        "Envío fotos de las piezas o del lugar para que puedan revisar los detalles."
       ].filter(Boolean);
       const destino = new URL("https://wa.me/573238000613");
       const solicitud = partes.join("\n");
