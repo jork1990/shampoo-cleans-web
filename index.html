@@ -109,9 +109,9 @@
 
     <section class="cotizador" id="cotizar">
       <div class="envoltura cotizador-grid">
-        <div class="encabezado"><div class="sobrelinea">Solicita tu cotización</div><h2>Cuéntanos qué servicio necesitas.</h2><p>Atendemos Bogotá y sus alrededores en zonas urbanas; el servicio de tapetes tiene cobertura específica indicada en su ficha. Completa los datos para abrir nuestro WhatsApp y adjuntar fotos de las piezas o del lugar del servicio.</p><div class="nota-privacidad">Esta página no guarda los datos. Al continuar, el texto se comparte con WhatsApp para precargar el mensaje; revísalo y decide si lo envías.</div></div>
+        <div class="encabezado"><div class="sobrelinea">Solicita tu cotización</div><h2>Cuéntanos qué servicio necesitas.</h2><p>Atendemos Bogotá y sus alrededores en zonas urbanas; no prestamos servicio en fincas. Completa los datos para abrir nuestro WhatsApp y adjuntar fotos de las piezas o del lugar del servicio.</p><div class="nota-privacidad">Esta página no guarda los datos. Al continuar, el texto se comparte con WhatsApp para precargar el mensaje; revísalo y decide si lo envías.</div></div>
         <form class="formulario" id="formCotizacion">
-          <label for="nombre">¿Cómo te llamas?</label><input id="nombre" name="nombre" autocomplete="name" maxlength="100" required>
+          <label for="nombre">¿Cómo te llamas?</label><input id="nombre" name="nombre" autocomplete="name" maxlength="100" pattern=".*\S.*" title="Escribe tu nombre, no solo espacios." required>
           <fieldset class="servicios-elegidos" aria-describedby="ayudaServicios">
             <legend>¿Qué deseas cotizar? <span style="font-weight:400;color:#5d6b63">(puedes elegir varios)</span></legend>
             <div class="opciones-servicio" id="opcionesServicio">
@@ -131,7 +131,7 @@
             </div>
             <div class="otro-servicio" id="otroServicio" hidden>
               <label for="otroDetalle">¿Qué otro servicio necesitas?</label>
-              <input id="otroDetalle" name="otro_detalle" maxlength="100" placeholder="Descríbelo brevemente">
+              <input id="otroDetalle" name="otro_detalle" maxlength="100" pattern=".*\S.*" title="Describe el servicio, no solo espacios." placeholder="Descríbelo brevemente">
             </div>
             <p class="ayuda" id="ayudaServicios">Selecciona al menos uno. Si necesitas cotizar varios, marca todos los que correspondan.</p>
           </fieldset>
@@ -248,7 +248,7 @@
       } catch {
         solicitudPreparada.focus();
         solicitudPreparada.select();
-        estado.textContent = "Seleccioné el mensaje. Cópialo con Ctrl+C y pégalo en WhatsApp.";
+        estado.textContent = "Mensaje seleccionado. Cópialo con el menú de tu dispositivo o con Ctrl+C y pégalo en WhatsApp.";
       }
     });
   </script>
