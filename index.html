@@ -15,138 +15,276 @@
   <meta name="twitter:card" content="summary_large_image">
   <title>Shampoo Cleans | Servicios para tu hogar</title>
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="preload" as="image" href="/assets/servicio-sofa-ilustrativo.jpg">
+  <link rel="preload" as="image" href="/assets/limpieza-sofa-hero.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap">
   <style>
-    :root{color-scheme:light;--verde:#173d32;--verde2:#275d4b;--verde3:#e8f0e9;--papel:#f7f8f4;--blanco:#fff;--tinta:#1c2923;--suave:#5d6b63;--linea:#dce4dc;--naranja:#d99152;--radio:22px;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--tinta);background:var(--papel);scroll-behavior:smooth}
-    *{box-sizing:border-box}body{margin:0;font-size:16px;line-height:1.6}a{color:inherit}button,input,select,textarea{font:inherit}.salto{position:absolute;left:-9999px;top:12px;background:#fff;padding:10px}.salto:focus{left:12px;z-index:10}.envoltura{width:min(1140px,calc(100% - 40px));margin:auto}
-    :focus-visible{outline:3px solid var(--verde2);outline-offset:3px}section[id],.hero[id]{scroll-margin-top:90px}.hero :focus-visible,.cierre :focus-visible{outline-color:#fff}.formulario input:focus-visible,.formulario select:focus-visible,.formulario textarea:focus-visible{outline:3px solid var(--verde2);outline-offset:2px}
-    header{position:sticky;top:0;z-index:5;background:rgba(247,248,244,.94);backdrop-filter:blur(14px);border-bottom:1px solid rgba(220,228,220,.8)}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.marca{display:flex;align-items:center;gap:11px;text-decoration:none;font-weight:800;letter-spacing:-.04em;color:var(--verde);font-size:1.12rem}.sello{width:39px;height:39px;display:grid;place-items:center;border-radius:13px;background:var(--verde);color:white;font-size:20px}.links{display:flex;align-items:center;gap:28px}.links a{text-decoration:none;color:var(--suave);font-weight:600;font-size:.95rem}.links a:hover{color:var(--verde)}.boton{display:inline-flex;align-items:center;justify-content:center;min-height:49px;padding:0 21px;border:0;border-radius:999px;background:var(--verde);color:white;text-decoration:none;font-weight:750;cursor:pointer;transition:transform .18s,background .18s}.boton:hover{background:var(--verde2);transform:translateY(-1px)}.boton.secundario{background:var(--blanco);color:var(--verde);box-shadow:inset 0 0 0 1px var(--linea)}.boton.secundario:hover{background:var(--verde3)}
-    .hero{padding:42px 0 70px}.hero-inner{position:relative;min-height:540px;overflow:hidden;border-radius:30px;background:var(--verde);color:white;display:flex;align-items:center}.hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center}.hero-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,44,34,.91) 0%,rgba(14,44,34,.82) 37%,rgba(14,44,34,.28) 67%,rgba(14,44,34,.03) 100%)}.hero-copy{position:relative;z-index:1;max-width:620px;padding:clamp(32px,7vw,82px)}.hero-caption{position:absolute;z-index:1;right:16px;bottom:16px;padding:5px 10px;border-radius:999px;background:rgba(20,39,30,.68);color:#fff;font-size:.78rem}.eyebrow{font-size:.8rem;letter-spacing:.15em;text-transform:uppercase;font-weight:800;color:#c5dbc7}.hero h1{max-width:620px;font-size:clamp(2.7rem,6vw,5.2rem);line-height:1.02;letter-spacing:-.065em;margin:17px 0 20px}.hero p{max-width:500px;font-size:1.12rem;color:rgba(255,255,255,.84);margin:0 0 29px}.hero-actions{display:flex;flex-wrap:wrap;gap:12px}.hero .boton{background:#f0d5ad;color:#2a3d30}.hero .boton:hover{background:#f6e6ce}.hero .boton.secundario{color:#fff;background:rgba(255,255,255,.12);box-shadow:inset 0 0 0 1px rgba(255,255,255,.3)}
-    section{padding:78px 0}.encabezado{max-width:680px;margin-bottom:34px}.sobrelinea{color:var(--verde2);font-weight:800;text-transform:uppercase;letter-spacing:.12em;font-size:.78rem}.encabezado h2{font-size:clamp(2rem,4vw,3.25rem);line-height:1.08;letter-spacing:-.05em;color:var(--verde);margin:12px 0}.encabezado p{color:var(--suave);font-size:1.07rem;margin:0}.servicios{background:#fff}.grid-servicios{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}.servicio{grid-column:span 2;min-height:205px;padding:24px;border:1px solid var(--linea);border-radius:var(--radio);background:linear-gradient(145deg,#fff,#f6f8f4)}.servicio:nth-child(4),.servicio:nth-child(5){grid-column:span 3}.icono{width:46px;height:46px;display:grid;place-items:center;border-radius:15px;background:var(--verde3);font-size:23px}.servicio h3{font-size:1.14rem;line-height:1.25;color:var(--verde);margin:19px 0 8px}.servicio p{margin:0;color:var(--suave);font-size:.96rem}
-    .proceso{display:grid;grid-template-columns:1fr 1fr;gap:clamp(35px,8vw,100px);align-items:center}.proceso .encabezado{margin:0}.pasos{display:grid;gap:12px}.paso{display:grid;grid-template-columns:44px 1fr;gap:15px;padding:17px 0;border-bottom:1px solid var(--linea)}.paso:last-child{border:0}.paso-num{width:40px;height:40px;display:grid;place-items:center;border-radius:50%;background:var(--verde);color:white;font-weight:800}.paso h3{font-size:1.02rem;margin:0 0 3px;color:var(--verde)}.paso p{margin:0;color:var(--suave)}
-    .cotizador{background:#eaf0e9}.cotizador-grid{display:grid;grid-template-columns:.82fr 1.18fr;gap:44px;align-items:start}.nota-privacidad{margin-top:24px;padding:17px 19px;border-left:3px solid var(--naranja);background:rgba(255,255,255,.55);border-radius:0 13px 13px 0;color:var(--suave);font-size:.94rem}.formulario{padding:clamp(22px,4vw,38px);background:#fff;border:1px solid var(--linea);border-radius:26px;box-shadow:0 18px 48px rgba(23,61,50,.08)}.formulario label{display:block;font-weight:700;color:var(--verde);margin:15px 0 6px}.formulario label:first-child{margin-top:0}.formulario input,.formulario select,.formulario textarea{width:100%;min-height:48px;padding:11px 13px;border:1px solid #cbd7cc;border-radius:11px;background:#fff;color:var(--tinta)}.formulario textarea{min-height:104px;resize:vertical}.formulario input:focus,.formulario select:focus,.formulario textarea:focus{outline:3px solid rgba(39,93,75,.16);border-color:var(--verde2)}.servicios-elegidos{border:0;padding:0;margin:17px 0 0}.servicios-elegidos legend{padding:0;color:var(--verde);font-weight:750}.opciones-servicio{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:9px}.opcion-servicio{display:flex!important;align-items:center;gap:10px;margin:0!important;padding:11px 12px;border:1px solid var(--linea);border-radius:12px;background:#fbfcfa;font-size:.92rem}.opcion-servicio:has(input:checked){border-color:var(--verde2);background:var(--verde3)}.formulario .opcion-servicio input{flex:0 0 18px;width:18px;min-height:18px;height:18px;margin:0;accent-color:var(--verde2)}.otro-servicio[hidden],.mensaje-preparado[hidden]{display:none}.mensaje-preparado{margin-top:18px;padding:18px;border:1px solid var(--linea);border-radius:16px;background:#f7f9f6}.mensaje-preparado h3{margin:0 0 4px;color:var(--verde);font-size:1.08rem}.mensaje-preparado p{margin:0 0 10px;color:var(--suave);font-size:.92rem}.mensaje-preparado textarea{min-height:150px;font-family:inherit}.mensaje-preparado .boton{width:100%;margin-top:10px}.ayuda{color:var(--suave);font-size:.9rem;margin:8px 0 18px}.boton-enviar{width:100%;margin-top:18px}.estado{min-height:26px;margin:12px 0 0;color:var(--verde);font-weight:650}.faq{background:#fff}.faq-lista{max-width:850px}.faq details{border-bottom:1px solid var(--linea);padding:18px 0}.faq summary{cursor:pointer;list-style:none;font-weight:750;font-size:1.05rem;color:var(--verde)}.faq summary::-webkit-details-marker{display:none}.faq summary:after{content:"+";float:right;color:var(--verde2);font-size:1.3rem}.faq details[open] summary:after{content:"−"}.faq details p{max-width:700px;color:var(--suave);margin:12px 0 0}
-    .cierre{padding:52px 0}.cierre-inner{padding:clamp(28px,5vw,54px);border-radius:26px;background:var(--verde);color:white;display:flex;align-items:center;justify-content:space-between;gap:24px}.cierre h2{max-width:550px;font-size:clamp(1.8rem,4vw,3rem);line-height:1.1;letter-spacing:-.045em;margin:0}.cierre .boton{background:#f0d5ad;color:#2a3d30;white-space:nowrap}footer{padding:28px 0 38px;color:var(--suave);font-size:.9rem;border-top:1px solid var(--linea)}.footer-inner{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}.footer-inner p{margin:0}
-    @media(max-width:760px){.links a:not(.boton){display:none}.nav{height:66px}.hero{padding:20px 0 40px}.hero-inner{min-height:580px;align-items:flex-end}.hero-img{object-position:62% center}.hero-shade{background:linear-gradient(0deg,rgba(14,44,34,.92),rgba(14,44,34,.5) 60%,rgba(14,44,34,.08))}.hero-copy{padding:28px}.hero h1{font-size:clamp(2.6rem,12vw,4.2rem)}section{padding:58px 0}.grid-servicios{grid-template-columns:1fr 1fr}.servicio,.servicio:nth-child(4),.servicio:nth-child(5){grid-column:span 1;min-height:195px}.proceso,.cotizador-grid{grid-template-columns:1fr;gap:30px}.cierre-inner{align-items:flex-start;flex-direction:column}.cierre .boton{white-space:normal}}@media(max-width:460px){.envoltura{width:min(100% - 28px,1140px)}.grid-servicios,.opciones-servicio{grid-template-columns:1fr}.servicio,.servicio:nth-child(4),.servicio:nth-child(5){min-height:0}.hero-copy{padding:24px}.hero p{font-size:1.02rem}.hero-actions .boton{width:100%}.marca{font-size:1rem}}
-    .barra-superior{background:#173d32;color:#fff;font-size:.88rem}.barra-superior .envoltura{display:flex;justify-content:space-between;gap:16px;padding:7px 0}.barra-superior a{color:#fff;text-decoration:none;font-weight:700}
-    header{background:#fff}.nav{height:82px}.links a.boton,.links a.boton:hover{color:#fff}.hero{padding:20px 0 48px}.hero-inner{border-radius:18px;min-height:450px;justify-content:flex-end}.hero-shade{background:linear-gradient(90deg,rgba(10,32,24,.08) 15%,rgba(10,32,24,.55) 47%,rgba(10,32,24,.95) 100%)}.hero-copy{width:55%;max-width:620px;padding:clamp(30px,5vw,65px)}.hero h1{font-size:clamp(2.5rem,4.5vw,4.3rem);letter-spacing:-.045em}.hero .boton{background:#a9d45c;color:#173d32}.hero .boton:hover{background:#c3e68a}
-    .servicios{padding:64px 0}.grid-servicios{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.servicio,.servicio:nth-child(4),.servicio:nth-child(5){grid-column:auto;min-height:0;display:flex;flex-direction:column;padding:0;overflow:hidden;background:#fff;box-shadow:0 6px 24px rgba(23,61,50,.07)}.servicio-visual{height:128px;display:flex;align-items:center;justify-content:center;background:#edf5ee;font-size:3.2rem}.servicio-visual.foto{background:linear-gradient(90deg,rgba(23,61,50,.08),rgba(23,61,50,.05)),url('/assets/servicio-sofa-ilustrativo.jpg') center 60% / cover}.servicio-visual img{width:100%;height:100%;object-fit:cover}.servicio-cuerpo{padding:20px 22px 24px;display:flex;flex:1;flex-direction:column;align-items:flex-start}.servicio h3{margin:0 0 8px}.servicio p{flex:1;margin-bottom:18px}.servicio a{font-weight:750;color:var(--verde);text-decoration:none;border-bottom:2px solid #a9d45c}
-    .contacto-flotante{position:fixed;bottom:20px;right:20px;z-index:8;display:inline-flex;align-items:center;gap:8px;background:#176f4f;color:#fff;text-decoration:none;font-weight:750;border-radius:999px;padding:12px 18px;box-shadow:0 8px 24px rgba(0,0,0,.2)}
-    @media(max-width:760px){.barra-superior .envoltura{font-size:.8rem}.hero{padding:12px 0 36px}.hero-inner{min-height:590px;align-items:flex-end}.hero-copy{width:100%;padding:26px}.hero-shade{background:linear-gradient(0deg,rgba(10,32,24,.96),rgba(10,32,24,.62) 50%,rgba(10,32,24,.06) 90%)}.hero-img{object-position:40% center}.grid-servicios{grid-template-columns:repeat(2,minmax(0,1fr))}.servicio-visual{height:115px}.contacto-flotante{bottom:12px;right:12px}}
-    @media(max-width:460px){.grid-servicios{grid-template-columns:1fr}.servicio-visual{height:100px}.barra-superior .envoltura{align-items:center}.barra-superior{font-size:.75rem}.nav{gap:8px}.marca{font-size:.9rem;white-space:nowrap;gap:6px}.sello{width:33px;height:33px}.links .boton{min-height:42px;padding:0 12px;font-size:.83rem;white-space:nowrap}.hero-caption{top:12px;bottom:auto}.contacto-flotante{font-size:.9rem}}
-    /* Catálogo de servicios y navegación rápida. */
-    .categorias{background:#f1f7f2;border-bottom:1px solid var(--linea)}.categorias .envoltura{display:flex;align-items:center;gap:22px;overflow-x:auto;padding:12px 0;scrollbar-width:thin}.categorias strong{color:var(--verde);white-space:nowrap}.categorias a{color:var(--verde2);white-space:nowrap;text-decoration:none;font-weight:650;font-size:.94rem}.categorias a:hover{text-decoration:underline}.categorias a:focus-visible{outline-offset:-1px}
-    .beneficios{padding:0 0 28px}.beneficios-lista{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.beneficio{padding:18px 20px;border:1px solid var(--linea);border-radius:14px;background:#fff}.beneficio strong{display:block;color:var(--verde)}.beneficio span{color:var(--suave);font-size:.92rem}.servicio-visual{height:205px}.servicio-cuerpo a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 18px;border:1px solid var(--verde);border-radius:8px}.servicio-cuerpo a:hover{background:var(--verde);color:#fff}.servicio-visual.foto{background-position:center 56%}
-    @media(max-width:760px){.beneficios-lista{grid-template-columns:1fr;gap:8px}.beneficio{padding:12px 16px}.servicio-visual{height:165px}}
-    @media(max-width:460px){.servicio-visual{height:190px}}
-    .admin-seccion{background:#f1f7f2}.admin-caja{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start}.admin-caja h2{color:var(--verde);font-size:2rem;margin:8px 0}.admin-caja p{color:var(--suave)}.admin-caja form{padding:24px;border:1px solid var(--linea);border-radius:18px;background:#fff}.admin-caja label{display:block;color:var(--verde);font-weight:700}.admin-caja input{width:100%;min-height:48px;margin:8px 0 14px;padding:10px;border:1px solid #cbd7cc;border-radius:10px;font:inherit}.admin-caja button{width:100%}.admin-caja [role=status]{margin:8px 0 0;color:#8a2a20}.admin-caja input:focus-visible{outline:3px solid var(--verde2)}@media(max-width:760px){.admin-caja{grid-template-columns:1fr;gap:14px}}
-    .servicio-referencia{width:100%;margin:0 0 18px;padding:14px;border-radius:12px;background:#f3f8f4;color:var(--tinta)}.servicio-referencia p{font-size:.9rem;margin:0 0 8px}.servicio-referencia small{font-size:.8rem;color:var(--suave)}.servicio-referencia details{margin:0;border-top:1px solid var(--linea);padding:8px 0}.servicio-referencia summary{cursor:pointer;font-size:.92rem;font-weight:700;color:var(--verde)}.servicio-referencia details p{margin:8px 0 0;color:var(--suave)}.servicio .fuente-referencia{font-size:.84rem;min-height:0;padding:0;border:0;border-radius:0;color:var(--verde2);text-decoration:underline}.servicio .fuente-referencia:hover{background:transparent;color:var(--verde)}
-    /* Tarjetas de servicios: catálogo ordenado y efecto visible con mouse o teclado. */
-    .servicios .encabezado{max-width:none;text-align:center;margin:0 auto 34px}.servicios .encabezado p{max-width:740px;margin:auto}.grid-servicios{grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}.servicio,.servicio:nth-child(4),.servicio:nth-child(5){border:1px solid #e4ebe5;border-radius:16px;box-shadow:0 6px 20px rgba(23,61,50,.06);transition:transform .22s ease,box-shadow .22s ease}.servicio:hover,.servicio:focus-within{transform:translateY(-5px);box-shadow:0 14px 34px rgba(23,61,50,.16)}.servicio-visual{height:auto;aspect-ratio:1.12;overflow:hidden}.servicio-visual img{transition:transform .3s ease}.servicio:hover .servicio-visual img,.servicio:focus-within .servicio-visual img{transform:scale(1.045)}.servicio-cuerpo{align-items:center;text-align:center;padding:20px}.servicio-cuerpo h3{font-size:1.05rem;min-height:2.6em;display:flex;align-items:center;justify-content:center}.servicio-cuerpo>p{font-size:.92rem;min-height:4.6em}.servicio-referencia{margin:0 0 14px;padding:0;background:transparent;text-align:center}.servicio-referencia .precio-referencia{display:flex;flex-direction:column;gap:1px;margin:0 0 10px;color:var(--verde)}.precio-referencia span,.precio-referencia small{font-size:.82rem;color:var(--suave)}.precio-referencia strong{font-size:1.35rem}.mas-detalles{text-align:left;border:1px solid var(--linea)!important;border-radius:10px;padding:10px!important}.mas-detalles>summary{text-align:center}.mas-detalles details:first-of-type{margin-top:8px}.servicio-cuerpo>a[data-servicio]{min-width:150px;border-radius:999px;margin-top:auto}.servicio-visual.foto{transition:filter .22s ease}.servicio:hover .servicio-visual.foto{filter:brightness(1.05)}@media(max-width:980px){.grid-servicios{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:760px){.grid-servicios{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:460px){.grid-servicios{grid-template-columns:1fr}.servicio-cuerpo>p,.servicio-cuerpo h3{min-height:0}}
+    :root{color-scheme:light;--petroleo:#0b4f56;--hondo:#07343a;--medio:#0e6b73;--bruma:#e6f0f0;--papel:#f4f8f8;--tinta:#14292d;--suave:#4d6268;--linea:#d3e0e1;--naranja:#c2410c;--naranja2:#9a3412;--durazno:#ffb48a;--wa:#25d366;--wa2:#1ebe5a;--r:20px;--titulo:"Bricolage Grotesque","Segoe UI",Roboto,Arial,sans-serif;font-family:"Figtree","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;color:var(--tinta);background:#fff;scroll-behavior:smooth;scroll-padding-top:88px}
+    *{box-sizing:border-box}
+    body{margin:0;font-size:1.0625rem;line-height:1.6}
+    img{display:block;max-width:100%}
+    a{color:inherit}
+    button,input,textarea{font:inherit}
+    h1,h2,h3{font-family:var(--titulo);line-height:1.1;letter-spacing:-.02em;margin:0;text-wrap:balance}
+    h2{font-size:clamp(2rem,4vw,3.1rem);font-weight:800;color:var(--petroleo)}
+    p{margin:0}
+    section{padding:clamp(64px,8vw,108px) 0}
+    :focus-visible{outline:3px solid var(--medio);outline-offset:3px}
+    .oscuro :focus-visible{outline-color:#fff}
+    .envoltura{width:min(1200px,calc(100% - 48px));margin:auto}
+    .salto{position:absolute;left:-9999px;top:12px;background:#fff;padding:10px}.salto:focus{left:12px;z-index:30}
+    .icono{width:1.3em;height:1.3em;flex:none}
+    .encabezado{max-width:720px;margin-bottom:clamp(32px,4vw,52px)}
+    .encabezado p{color:var(--suave);font-size:1.14rem;margin-top:16px}
+
+    .boton{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:52px;padding:0 26px;border:0;border-radius:999px;background:var(--naranja);color:#fff;text-decoration:none;font-weight:700;cursor:pointer;transition:background .18s}
+    .boton:hover{background:var(--naranja2)}
+    .boton.wa{background:var(--wa);color:#06301d}.boton.wa:hover{background:var(--wa2)}
+    .boton.claro{background:#fff;color:var(--petroleo)}.boton.claro:hover{background:var(--bruma)}
+    .boton.borde{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}.boton.borde:hover{background:rgba(255,255,255,.14)}
+
+    header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--linea)}
+    .nav{height:76px;display:flex;align-items:center;gap:26px}
+    .marca{display:flex;align-items:center;gap:11px;margin-right:auto;text-decoration:none;font-family:var(--titulo);font-weight:800;font-size:1.25rem;letter-spacing:-.03em;color:var(--petroleo);white-space:nowrap}
+    .marca img{width:40px;height:40px}
+    .links{display:flex;align-items:center;gap:26px}
+    .links a{text-decoration:none;font-weight:600;font-size:1rem;color:var(--tinta);white-space:nowrap;padding:10px 0}
+    .links a:hover{color:var(--naranja)}
+    .links .equipo{color:var(--suave)}
+    .nav .boton{min-height:46px;padding:0 20px;white-space:nowrap}
+    .menu{display:none;width:46px;height:46px;padding:0;place-items:center;border:1px solid var(--linea);border-radius:50%;background:#fff;color:var(--petroleo);cursor:pointer}
+
+    .hero{position:relative;isolation:isolate;overflow:hidden;color:#fff;background:var(--hondo)}
+    .hero-img{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:70% 35%}
+    .hero:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(7,52,58,.96) 0%,rgba(7,52,58,.88) 36%,rgba(7,52,58,.3) 64%,rgba(7,52,58,0) 82%)}
+    .hero-copy{padding:clamp(64px,9vw,120px) 0 clamp(140px,15vw,190px);max-width:620px}
+    .hero h1{font-size:clamp(2.7rem,6vw,4.9rem);font-weight:800;line-height:1;letter-spacing:-.035em}
+    .hero p{margin:24px 0 34px;max-width:510px;font-size:1.2rem;color:#e2eff0}
+    .acciones{display:flex;flex-wrap:wrap;gap:12px}
+    .ilustrativa{position:absolute;right:14px;top:14px;padding:3px 11px;border-radius:999px;background:rgba(7,52,58,.78);color:#fff;font-size:.82rem}
+
+    /* Dos puertas de entrada: suben sobre la foto del inicio. */
+    .puertas{position:relative;z-index:1;margin-top:-100px;display:grid;grid-template-columns:1.25fr 1fr;gap:20px}
+    .puerta{position:relative;isolation:isolate;display:flex;flex-direction:column;justify-content:flex-end;min-height:380px;padding:30px;overflow:hidden;border-radius:var(--r);color:#fff;text-decoration:none;background:var(--hondo)}
+    .puerta img{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;transition:transform .5s}
+    .puerta:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,rgba(7,52,58,.96) 8%,rgba(7,52,58,.72) 42%,rgba(7,52,58,0) 78%)}
+    .puerta:hover img{transform:scale(1.04)}
+    .puerta:focus-visible{outline-color:var(--naranja)}
+    .puerta h2{color:#fff;font-size:clamp(1.7rem,3vw,2.4rem)}
+    .puerta p{max-width:440px;margin:10px 0 18px;color:#e2eff0}
+    .ir{display:inline-flex;align-items:center;gap:8px;font-weight:700;color:var(--durazno)}
+
+    .rejilla{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;align-items:stretch}
+    .rejilla.tres{grid-template-columns:repeat(3,minmax(0,1fr))}
+    .servicio{display:flex;flex-direction:column;overflow:hidden;border:1px solid var(--linea);border-radius:var(--r);background:#fff}
+    .servicio.ancha{grid-column:span 2}
+    .foto{height:200px;overflow:hidden;background:var(--bruma)}
+    .foto img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+    .servicio:hover .foto img{transform:scale(1.04)}
+    .cuerpo{display:flex;flex:1;flex-direction:column;padding:22px}
+    .cuerpo h3{font-size:1.32rem;font-weight:700;color:var(--petroleo)}
+    .cuerpo>p{margin:10px 0 18px;color:var(--suave);font-size:1rem;line-height:1.5}
+    .precio{margin-top:auto;padding-top:16px;border-top:1px solid var(--linea)}
+    .precio span,.precio small{display:block;font-size:.92rem;line-height:1.5;color:var(--suave)}
+    .precio strong{display:block;font-family:var(--titulo);font-size:1.75rem;line-height:1.2;font-variant-numeric:tabular-nums;color:var(--tinta)}
+    .condiciones{margin:14px 0 18px;font-size:.96rem}
+    .condiciones summary{display:inline-flex;align-items:center;min-height:32px;cursor:pointer;font-weight:600;color:var(--medio);text-decoration:underline;text-underline-offset:4px;list-style:none}
+    .condiciones summary::-webkit-details-marker{display:none}
+    .condiciones h4{margin:12px 0 2px;font-size:.96rem;color:var(--tinta)}
+    .condiciones p{color:var(--suave);line-height:1.5}
+    .cuerpo>.boton{min-height:48px;padding:0 18px;background:var(--bruma);color:var(--petroleo)}
+    .cuerpo>.boton:hover{background:var(--naranja);color:#fff}
+    .nota-precio{max-width:840px;margin-top:32px;color:var(--suave)}.nota-precio strong{color:var(--tinta)}
+    #instalaciones{background:var(--papel)}
+
+    .porque{background:var(--petroleo);color:#fff}
+    .porque .envoltura{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(36px,7vw,96px);align-items:center}
+    .porque h2{color:#fff}
+    .porque ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;column-gap:36px}
+    .porque li{display:flex;gap:14px;align-items:flex-start;padding:20px 0;border-top:1px solid rgba(255,255,255,.24);font-size:1.12rem;font-weight:600;line-height:1.35}
+    .porque .icono{width:24px;height:24px;color:var(--durazno)}
+
+    .pasos{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:24px}
+    .pasos li{position:relative}
+    .pasos li:not(:last-child):before{content:"";position:absolute;top:25px;left:64px;right:-12px;height:2px;background:var(--linea)}
+    .pasos b{width:52px;height:52px;display:grid;place-items:center;border-radius:50%;background:var(--naranja);color:#fff;font-family:var(--titulo);font-size:1.3rem}
+    .pasos h3{margin:20px 0 8px;font-size:1.22rem;font-weight:700;color:var(--petroleo)}
+    .pasos p{color:var(--suave);font-size:1rem;line-height:1.5}
+
+    #zonas{background:var(--bruma)}
+    .zonas{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,7vw,96px);align-items:center}
+    .zonas .encabezado{margin:0}
+    .lugares{list-style:none;margin:0 0 22px;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+    .lugares li{padding:9px 18px;border-radius:999px;background:#fff;font-weight:600}
+    .lugares li:first-child{background:var(--petroleo);color:#fff}
+    .zonas p+p{margin-top:8px}
+
+    .cotizador{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(32px,6vw,80px);align-items:start}
+    .cotizador .encabezado{margin:0}
+    .contacto{margin:30px 0 0;display:grid;gap:18px}.contacto dt{font-weight:700;color:var(--petroleo)}.contacto dd{margin:2px 0 0;color:var(--suave)}.contacto a{color:var(--petroleo);font-weight:700;font-size:1.2rem}
+    .cotizador .encabezado .privacidad{margin-top:26px;font-size:1rem}
+    .formulario{padding:clamp(22px,4vw,40px);border-radius:26px;background:var(--papel);border:1px solid var(--linea)}
+    .formulario label,.formulario legend{display:block;font-weight:700;color:var(--tinta);margin:20px 0 7px;padding:0}
+    .formulario label:first-child{margin-top:0}
+    .formulario label span.opcional,.formulario legend span{font-weight:400;color:var(--suave)}
+    .formulario input,.formulario textarea{width:100%;min-height:50px;padding:11px 14px;border:1px solid #9db3b6;border-radius:12px;background:#fff;color:var(--tinta)}
+    .formulario textarea{min-height:108px;resize:vertical}
+    .formulario fieldset{border:0;padding:0;margin:20px 0 0}.formulario legend{margin-top:0}
+    .opciones{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+    .formulario .opcion{display:flex;align-items:center;gap:11px;margin:0;padding:11px 13px;min-height:50px;border:1px solid var(--linea);border-radius:12px;background:#fff;font-weight:500;font-size:1rem;line-height:1.3;cursor:pointer}
+    .opcion:has(input:checked){border-color:var(--medio);background:var(--bruma)}
+    .formulario .opcion input{flex:none;width:19px;height:19px;min-height:0;margin:0;accent-color:var(--petroleo)}
+    .ayuda{color:var(--suave);font-size:.96rem;margin:10px 0 0}
+    .formulario .boton{width:100%;margin-top:20px}
+    .estado{min-height:26px;margin-top:12px;font-weight:600;color:var(--petroleo)}
+    [hidden]{display:none!important}
+    .preparado{margin-top:14px;padding:20px;border-radius:16px;background:#fff;border:1px solid var(--linea)}
+    .preparado h3{font-size:1.15rem;color:var(--petroleo)}.preparado p{margin-top:6px;color:var(--suave);font-size:.96rem}
+
+    .faq{background:var(--papel)}
+    .faq .envoltura{display:grid;grid-template-columns:.7fr 1.3fr;gap:clamp(28px,6vw,80px);align-items:start}
+    .faq details{border-top:1px solid var(--linea)}.faq details:last-child{border-bottom:1px solid var(--linea)}
+    .faq summary{display:flex;justify-content:space-between;gap:20px;padding:20px 0;cursor:pointer;list-style:none;font-weight:700;font-size:1.12rem;color:var(--tinta)}
+    .faq summary::-webkit-details-marker{display:none}
+    .faq summary:after{content:"+";font-size:1.5rem;line-height:1;color:var(--naranja)}.faq details[open] summary:after{content:"−"}
+    .faq details p{padding:0 40px 22px 0;color:var(--suave)}
+
+    .cierre{position:relative;isolation:isolate;overflow:hidden;background:var(--hondo);color:#fff}
+    .cierre>img{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:50% 60%}
+    .cierre:before{content:"";position:absolute;inset:0;z-index:-1;background:rgba(7,52,58,.84)}
+    .cierre .envoltura{text-align:center}.cierre h2{max-width:760px;margin:0 auto 30px;color:#fff}.cierre .acciones{justify-content:center}
+
+    footer{background:var(--hondo);color:#cfe0e2;padding:64px 0 100px;font-size:1rem}
+    .pie{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:36px}
+    .pie .marca{color:#fff;margin-bottom:14px}
+    .pie h3{font-size:1.08rem;color:#fff;margin-bottom:12px}
+    .pie ul{list-style:none;margin:0;padding:0}.pie li a{display:inline-block;padding:5px 0}
+    .pie a{text-decoration:none}.pie a:hover{text-decoration:underline}
+    .admin{margin-top:44px;border-top:1px solid rgba(255,255,255,.2);padding-top:22px}
+    .admin summary{cursor:pointer;font-weight:700;color:#fff;min-height:32px}
+    .admin-caja{display:grid;grid-template-columns:1fr 1fr;gap:36px;padding-top:18px}
+    .admin-caja p+p{margin-top:10px}.admin-caja label{display:block;font-weight:700;color:#fff;margin-bottom:7px}
+    .admin-caja input{width:100%;min-height:50px;padding:11px 14px;border:1px solid #9db3b6;border-radius:12px;background:#fff;color:var(--tinta)}.admin-caja .boton{margin-top:12px}
+    #estadoAdmin{margin-top:10px;color:var(--durazno)}
+
+    .flotante{position:fixed;right:20px;bottom:20px;z-index:15;display:grid;place-items:center;width:62px;height:62px;border-radius:50%;background:var(--wa);color:#06301d;box-shadow:0 8px 24px rgba(7,52,58,.3)}
+    .flotante:hover{background:var(--wa2)}.flotante .icono{width:33px;height:33px}
+
+    @media(min-width:761px) and (max-width:1080px){.hero-copy{max-width:400px}}
+    @media(min-width:1081px){.servicio.ancha{display:grid;grid-template-columns:1fr 1fr}.servicio.ancha .foto{height:100%;min-height:0;position:relative}.servicio.ancha .foto img{position:absolute;inset:0;object-position:38% 50%}.servicio.ancha .cuerpo h3{font-size:1.6rem}}
+    @media(max-width:1080px){
+      .menu{display:grid}
+      .links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;padding:8px 24px 18px;background:#fff;border-bottom:1px solid var(--linea);box-shadow:0 16px 28px rgba(7,52,58,.12)}
+      .links.abierto{display:flex}.links a{padding:14px 0;border-bottom:1px solid var(--linea);font-size:1.1rem}.links a:last-child{border:0}
+      .nav{gap:12px}
+      .rejilla,.rejilla.tres{grid-template-columns:repeat(2,minmax(0,1fr))}
+      .pasos{grid-template-columns:1fr;gap:0;max-width:640px}.pasos li{display:grid;grid-template-columns:52px 1fr;column-gap:20px;padding-bottom:26px}.pasos b{grid-row:span 2}.pasos h3{margin:4px 0 4px}.pasos li:not(:last-child):before{top:52px;bottom:0;left:25px;right:auto;width:2px;height:auto}
+      .pie{grid-template-columns:1fr 1fr}
+    }
+    @media(max-width:760px){
+      .envoltura{width:calc(100% - 36px)}
+      .hero-img{height:62%;bottom:auto;object-position:78% 30%}
+      .hero:before{background:linear-gradient(0deg,var(--hondo) 46%,rgba(7,52,58,.72) 62%,rgba(7,52,58,.12) 88%)}
+      .hero-copy{padding:250px 0 136px}.hero p{font-size:1.1rem;margin:18px 0 26px}
+      .puertas,.porque .envoltura,.zonas,.cotizador,.faq .envoltura,.admin-caja{grid-template-columns:1fr}
+      .puerta{min-height:300px;padding:24px}
+    }
+    @media(max-width:560px){
+      .rejilla,.rejilla.tres,.opciones,.porque ul{grid-template-columns:1fr}.servicio.ancha{grid-column:auto}
+      .porque li{padding:15px 0}.acciones .boton{width:100%}
+      .marca{font-size:1.08rem;gap:8px}.marca img{width:34px;height:34px}.nav{height:68px}.nav .boton{padding:0 16px;min-height:44px}.menu{width:44px;height:44px}
+      .pie{grid-template-columns:1fr}
+    }
     @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
-    /* Estilo 2026-12: verde petróleo, naranja para acciones, fondo blanco y gris claro, WhatsApp siempre visible. */
-    :root{--verde:#0b4f56;--verde2:#0e6b73;--verde3:#e4f1f2;--papel:#f3f5f7;--tinta:#1b2a2f;--suave:#56676d;--linea:#dbe3e6;--naranja:#c2410c;--naranja2:#9a3412;--wa:#25d366;--wa2:#1ebe5a;font-family:"Segoe UI",Roboto,"Helvetica Neue",Arial,system-ui,sans-serif}
-    .barra-superior{background:var(--verde)}.barra-superior a{display:inline-flex;align-items:center;gap:6px}.icono-wa{width:1.15em;height:1.15em;flex:0 0 auto}
-    .boton{background:var(--naranja);color:#fff;gap:8px}.boton:hover{background:var(--naranja2)}.links a.boton{background:var(--naranja)}.links a.boton:hover{background:var(--naranja2)}
-    .boton.wa,.boton-enviar{background:var(--wa);color:#06301d;gap:8px}.boton.wa:hover,.boton-enviar:hover{background:var(--wa2)}
-    .hero .boton{background:var(--wa);color:#06301d;gap:8px}.hero .boton:hover{background:var(--wa2)}.hero .boton.secundario{background:rgba(255,255,255,.12);color:#fff}.hero .boton.llamar{background:var(--naranja);color:#fff}.hero .boton.llamar:hover{background:var(--naranja2)}
-    .hero-shade{background:linear-gradient(90deg,rgba(6,40,46,.06) 15%,rgba(6,40,46,.55) 47%,rgba(6,40,46,.95) 100%)}.eyebrow{color:#bfe3e6}
-    .sobrelinea{color:var(--naranja)}.categorias{background:#fff}.cotizador,.admin-seccion{background:var(--papel)}.servicio-visual{background:var(--verde3)}
-    .servicio-cuerpo>a[data-servicio]{border-color:var(--naranja);color:var(--naranja)}.servicio-cuerpo>a[data-servicio]:hover{background:var(--naranja);color:#fff}
-    .nota-precio{max-width:850px;margin:26px auto 0;padding:14px 18px;border-left:4px solid var(--naranja);border-radius:0 12px 12px 0;background:#fff7f2;color:var(--tinta);font-size:.95rem;text-align:left}
-    .beneficios-lista{grid-template-columns:repeat(3,1fr)}.beneficio{display:flex;gap:12px;align-items:flex-start}.beneficio .check{flex:0 0 28px;height:28px;display:grid;place-items:center;border-radius:50%;background:var(--verde3);color:var(--verde);font-weight:800}
-    .pasos.cinco .paso-num{background:var(--naranja)}.beneficios{padding:56px 0;background:var(--papel)}
-    .datos-contacto{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:8px}.datos-contacto li{padding:10px 14px;border:1px solid var(--linea);border-radius:12px;background:#fff}.datos-contacto strong{color:var(--verde)}
-    .cierre-inner{background:var(--verde)}.cierre .acciones{display:flex;flex-wrap:wrap;gap:10px}.cierre .boton{background:var(--wa);color:#06301d}.cierre .boton:hover{background:var(--wa2)}.cierre .boton.llamar{background:var(--naranja);color:#fff}
-    .contacto-flotante{background:var(--wa);color:#06301d;padding:14px 20px;font-size:1rem;box-shadow:0 10px 28px rgba(6,48,29,.3)}.contacto-flotante:hover{background:var(--wa2)}.contacto-flotante .icono-wa{width:24px;height:24px}
-    @media(max-width:760px){.beneficios-lista{grid-template-columns:1fr}.hero-shade{background:linear-gradient(0deg,rgba(6,40,46,.96),rgba(6,40,46,.62) 50%,rgba(6,40,46,.06) 90%)}}
   </style>
 </head>
 <body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.2-.2-.4-.3Z"/></symbol><symbol id="i-flecha" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M4 12h15m-6-6 6 6-6 6"/></symbol><symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="m4 12.5 5.5 5.5L20 7"/></symbol><symbol id="i-menu" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></symbol></svg>
   <a class="salto" href="#contenido">Saltar al contenido</a>
-  <div class="barra-superior"><div class="envoltura"><span>Cotizaciones 24 horas · Bogotá y alrededores urbanos</span><a href="https://wa.me/573238000513" target="_blank" rel="noopener noreferrer"><svg class="icono-wa" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.2-.2-.4-.3Z"/></svg>WhatsApp +57 323 800 0513</a></div></div>
   <header>
     <nav class="nav envoltura" aria-label="Navegación principal">
-      <a class="marca" href="#inicio"><span class="sello" aria-hidden="true">✦</span><span>Shampoo Cleans</span></a>
-      <div class="links"><a href="#inicio">Inicio</a><a href="#servicios">Servicios</a><a href="#proceso">Cómo cotizar</a><a href="#administracion">Administración</a><a class="boton" href="#cotizar">Solicitar cotización</a></div>
+      <a class="marca" href="#inicio"><img src="/favicon.svg" alt="" width="40" height="40">Shampoo Cleans</a>
+      <div class="links" id="enlaces"><a href="#servicios">Limpieza</a><a href="#instalaciones">Instalación y armado</a><a href="#proceso">Cómo funciona</a><a href="#zonas">Zonas</a><a href="#preguntas">Preguntas</a><a class="equipo" href="#administracion">Administración</a></div>
+      <a class="boton" href="#cotizar">Cotizar</a>
+      <button class="menu" id="menu" type="button" aria-label="Menú" aria-expanded="false" aria-controls="enlaces"><svg class="icono" aria-hidden="true" focusable="false"><use href="#i-menu"/></svg></button>
     </nav>
   </header>
-  <nav class="categorias" aria-label="Categorías de servicios"><div class="envoltura"><strong>Servicios</strong><a href="#servicios">Todos</a><a href="#cotizar" data-servicio="Sofá o mueble tapizado">Sofás</a><a href="#cotizar" data-servicio="Colchón">Colchones</a><a href="#cotizar" data-servicio="Sillas de comedor">Sillas</a><a href="#cotizar" data-servicio="Persianas">Persianas</a><a href="#cotizar" data-servicio="Interior de vehículo">Vehículos</a><a href="#cotizar" data-servicio="Limpieza de tapetes">Tapetes</a><a href="#cotizar" data-servicio="Limpieza de cortinas">Limpieza de cortinas</a><a href="#instalaciones">Armado de clósets</a><a href="#instalaciones">Televisores</a></div></nav>
   <main id="contenido">
-    <div class="hero" id="inicio">
-      <div class="envoltura">
-        <div class="hero-inner">
-          <img class="hero-img" src="/assets/servicio-sofa-ilustrativo.jpg" alt="Imagen ilustrativa de limpieza profesional de un sofá" fetchpriority="high">
-          <div class="hero-shade"></div>
-          <span class="hero-caption">Imagen ilustrativa</span>
-          <div class="hero-copy">
-            <div class="eyebrow">Shampoo Cleans · servicio a domicilio</div>
-            <h1>Soluciones profesionales para tu hogar</h1>
-            <p>Realizamos limpieza de muebles, armado de clósets e instalación de televisores directamente en tu domicilio. Solicita tu cotización por WhatsApp.</p>
-            <div class="hero-actions"><a class="boton" href="https://wa.me/573238000513" target="_blank" rel="noopener noreferrer"><svg class="icono-wa" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.2-.2-.4-.3Z"/></svg>Escribir por WhatsApp</a><a class="boton secundario" href="#servicios">Ver nuestros servicios</a></div>
-          </div>
-        </div>
-      </div>
+    <div class="hero oscuro" id="inicio">
+      <img class="hero-img" src="/assets/limpieza-sofa-hero.jpg" alt="Imagen ilustrativa de limpieza profesional de un sofá" width="1672" height="941" fetchpriority="high">
+      <span class="ilustrativa">Imagen ilustrativa</span>
+      <div class="envoltura"><div class="hero-copy">
+        <h1>Soluciones profesionales para tu hogar</h1>
+        <p>Realizamos limpieza de muebles, armado de clósets e instalación de televisores directamente en tu domicilio en Bogotá.</p>
+        <div class="acciones"><a class="boton wa" href="https://wa.me/573238000513" target="_blank" rel="noopener noreferrer"><svg class="icono" aria-hidden="true" focusable="false"><use href="#i-wa"/></svg>Escribir por WhatsApp</a><a class="boton borde" href="#servicios">Ver servicios y precios</a></div>
+      </div></div>
     </div>
 
-    <section class="beneficios" aria-labelledby="porque"><div class="envoltura"><div class="encabezado"><div class="sobrelinea">¿Por qué elegirnos?</div><h2 id="porque">Trabajo cuidadoso y precios claros</h2></div><div class="beneficios-lista"><div class="beneficio"><span class="check" aria-hidden="true">✓</span><strong>Atención a domicilio</strong></div><div class="beneficio"><span class="check" aria-hidden="true">✓</span><strong>Trabajo responsable y cuidadoso</strong></div><div class="beneficio"><span class="check" aria-hidden="true">✓</span><strong>Precios claros antes de realizar el servicio</strong></div><div class="beneficio"><span class="check" aria-hidden="true">✓</span><strong>Puntualidad y buena atención</strong></div><div class="beneficio"><span class="check" aria-hidden="true">✓</span><strong>Cotización por fotografías o WhatsApp</strong></div><div class="beneficio"><span class="check" aria-hidden="true">✓</span><strong>Servicio para hogares, oficinas y negocios</strong></div></div></div></section>
-    <section class="servicios" id="servicios">
-      <div class="envoltura">
-        <div class="encabezado"><div class="sobrelinea">Nuestros servicios</div><h2>Limpieza profesional de muebles</h2><p>Ayudamos a eliminar suciedad, manchas y malos olores de sofás, colchones, sillas, poltronas y otros muebles. Las imágenes son ilustrativas.</p></div>
-        <div class="grid-servicios">
-          <article class="servicio"><div class="servicio-visual foto" role="img" aria-label="Imagen ilustrativa de limpieza de sofá"></div><div class="servicio-cuerpo"><h3>Sofás y muebles tapizados</h3><p>Indica cuántos puestos tiene el sofá y las zonas que deseas atender.</p><div class="servicio-referencia"><p class="precio-referencia"><span>Precio de referencia</span><strong>$114.400</strong><small>De 1 a 2 puestos</small><small>3 puestos: $124.400</small></p><details class="mas-detalles"><summary>Ver condiciones del servicio</summary><details><summary>Inclusiones y exclusiones</summary><p>Referencia para limpieza de tapizados en tela; no contempla cuero, sintéticos ni reparación de daños.</p></details><details><summary>Condiciones</summary><p>La referencia varía según tamaño y cantidad; manchas y olores profundos pueden persistir.</p></details><details><summary>Recomendaciones</summary><p>Ventila el lugar y muestra las áreas que requieren atención.</p></details></details></div><a href="#cotizar" data-servicio="Sofá o mueble tapizado">Cotizar sofás</a></div></article>
-          <article class="servicio"><div class="servicio-visual"><img src="/assets/colchon-ilustrativo.jpg" alt="" loading="lazy"></div><div class="servicio-cuerpo"><h3>Colchones</h3><p>Cuéntanos el tamaño y las manchas o zonas que te interesa atender.</p><div class="servicio-referencia"><p class="precio-referencia"><span>Precio de referencia</span><strong>$114.400</strong><small>Sencillo</small><small>Doble o semidoble: $124.400</small><small>Queen: $134.400</small></p><details class="mas-detalles"><summary>Ver condiciones del servicio</summary><details><summary>Inclusiones y exclusiones</summary><p>Referencia para limpieza de colchones; no incluye reparación, cabeceros ni eliminación garantizada de olores o manchas difíciles.</p></details><details><summary>Condiciones</summary><p>La referencia cambia según tamaño y cantidad; el secado depende de la ventilación y puede tardar varias horas.</p></details><details><summary>Recomendaciones</summary><p>Indica tamaño, estado y manchas; deja el colchón en un lugar ventilado.</p></details></details></div><a href="#cotizar" data-servicio="Colchón">Cotizar colchones</a></div></article>
-          <article class="servicio"><div class="servicio-visual"><img src="/assets/silla-ilustrativa.jpg" alt="" loading="lazy"></div><div class="servicio-cuerpo"><h3>Sillas de comedor</h3><p>Comparte la cantidad de sillas y una foto donde se vea la tela.</p><div class="servicio-referencia"><p class="precio-referencia"><span>Precio de referencia</span><strong>$114.400</strong><small>4 sillas tapizadas</small></p><details class="mas-detalles"><summary>Ver condiciones del servicio</summary><details><summary>Inclusiones y exclusiones</summary><p>Referencia para sillas tapizadas en tela; excluye cuero, sintéticos, estructuras y reparación.</p></details><details><summary>Condiciones</summary><p>La cantidad y el tamaño afectan el valor; las manchas u olores pueden no desaparecer por completo.</p></details><details><summary>Recomendaciones</summary><p>Cuenta las sillas y comparte fotos claras de las superficies.</p></details></details></div><a href="#cotizar" data-servicio="Sillas de comedor">Cotizar sillas</a></div></article>
-          <article class="servicio"><div class="servicio-visual"><img src="/assets/persiana-ilustrativa.jpg" alt="" loading="lazy"></div><div class="servicio-cuerpo"><h3>Persianas</h3><p>Describe el tipo, su tamaño aproximado y el estado actual.</p><div class="servicio-referencia"><p class="precio-referencia"><span>Precio de referencia</span><strong>$114.400</strong><small>Según tamaño y tipo</small></p><details class="mas-detalles"><summary>Ver condiciones del servicio</summary><details><summary>Inclusiones y exclusiones</summary><p>La limpieza aplica a determinados tipos de persianas; se revisa el material antes de confirmar el servicio.</p></details><details><summary>Condiciones</summary><p>Es necesario identificar el material, el ancho y la altura; se revisa la compatibilidad antes de confirmar.</p></details><details><summary>Recomendaciones</summary><p>Envía fotos de la persiana y sus medidas, y despeja el área.</p></details></details></div><a href="#cotizar" data-servicio="Persianas">Cotizar persianas</a></div></article>
-          <article class="servicio"><div class="servicio-visual"><img src="/assets/vehiculo-ilustrativo.jpg" alt="" loading="lazy"></div><div class="servicio-cuerpo"><h3>Interiores de vehículos</h3><p>Cuéntanos qué partes deseas cotizar y envía fotos de las superficies.</p><div class="servicio-referencia"><p class="precio-referencia"><span>Precio de referencia</span><strong>$228.800</strong><small>Según tamaño y tipo</small></p><details class="mas-detalles"><summary>Ver condiciones del servicio</summary><details><summary>Inclusiones y exclusiones</summary><p>Referencia para aspirado y tapicería interior en tela; excluye lavado exterior, ventanas y techo.</p></details><details><summary>Condiciones</summary><p>Solicita acceso a electricidad, agua y espacio para el equipo; el secado varía según la ventilación.</p></details><details><summary>Recomendaciones</summary><p>Retira objetos personales y permite ventilar el vehículo después del servicio.</p></details></details></div><a href="#cotizar" data-servicio="Interior de vehículo">Cotizar vehículo</a></div></article>
-          <article class="servicio"><div class="servicio-visual"><img src="/assets/tapetes-ilustrativo.jpg" alt="" loading="lazy"></div><div class="servicio-cuerpo"><h3>Limpieza de tapetes</h3><p>Lavado a domicilio de tapetes removibles de fibra sintética. Indícanos las medidas y comparte fotos para cotizar.</p><div class="servicio-referencia"><p class="precio-referencia"><span>Precio de referencia</span><strong>$114.400</strong><small>140 × 160 cm</small><small>160 × 220 cm: $134.400</small></p><details class="mas-detalles"><summary>Ver condiciones del servicio</summary><details><summary>Inclusiones y exclusiones</summary><p>Referencia para tapetes removibles de fibra sintética; excluye alfombras fijas, fibras naturales o delicadas y reparación.</p></details><details><summary>Condiciones</summary><p>Atendemos en Bogotá y alrededores urbanos, excepto fincas. Confirma medidas y disponibilidad al cotizar; las manchas u olores profundos pueden permanecer.</p></details><details><summary>Recomendaciones</summary><p>Ten agua limpia disponible y procura un espacio ventilado; el secado puede variar entre 4 y 8 horas.</p></details></details></div><a href="#cotizar" data-servicio="Limpieza de tapetes">Cotizar tapetes</a></div></article>
-          <article class="servicio"><div class="servicio-visual"><img src="/assets/limpieza-cortinas-ilustrativo.jpg" alt="" loading="lazy"></div><div class="servicio-cuerpo"><h3>Limpieza de cortinas</h3><p>Indícanos el tipo de cortina, sus medidas y envíanos fotos para revisar tu solicitud.</p><div class="servicio-referencia"><p class="precio-referencia"><span>Precio de referencia</span><strong>$114.400</strong><small>Según tamaño y tipo</small></p><details class="mas-detalles"><summary>Ver condiciones del servicio</summary><details><summary>Inclusiones y exclusiones</summary><p>La referencia contempla ciertos tipos de persianas y excluye tela, bambú, fibras naturales y reparaciones; se verifica cada caso.</p></details><details><summary>Condiciones</summary><p>El valor depende del ancho y la altura; confirma material, acceso eléctrico y disponibilidad.</p></details><details><summary>Recomendaciones</summary><p>Mide el ancho total, envía fotos y despeja el acceso a las ventanas.</p></details></details></div><a href="#cotizar" data-servicio="Limpieza de cortinas">Cotizar limpieza</a></div></article>
+    <div class="envoltura puertas">
+      <a class="puerta" href="#servicios"><img src="/assets/tapetes-ilustrativo.jpg" alt=""><h2>Limpieza</h2><p>Sofás, colchones, sillas, persianas, vehículos, tapetes y cortinas.</p><span class="ir">Ver limpieza <svg class="icono" aria-hidden="true" focusable="false"><use href="#i-flecha"/></svg></span></a>
+      <a class="puerta" href="#instalaciones"><img src="/assets/montaje-televisor-ilustrativo.jpg" alt=""><h2>Instalación y armado</h2><p>Clósets, televisores, cortinas, cuadros y estanterías.</p><span class="ir">Ver instalación <svg class="icono" aria-hidden="true" focusable="false"><use href="#i-flecha"/></svg></span></a>
+    </div>
+
+    <section id="servicios"><div class="envoltura">
+        <div class="encabezado"><h2>Limpieza profesional de muebles</h2><p>Ayudamos a eliminar suciedad, manchas y malos olores de sofás, colchones, sillas, poltronas y otros muebles. Las imágenes son ilustrativas.</p></div>
+        <div class="rejilla">
+          <article class="servicio ancha"><div class="foto"><img src="/assets/servicio-sofa-ilustrativo.jpg" alt="" loading="lazy"></div><div class="cuerpo"><h3>Sofás y muebles tapizados</h3><p>Indica cuántos puestos tiene el sofá y las zonas que deseas atender.</p><div class="precio"><span>Precio de referencia</span><strong>$114.400</strong><small>De 1 a 2 puestos</small><small>3 puestos: $124.400</small></div><details class="condiciones"><summary>Ver condiciones</summary><h4>Inclusiones y exclusiones</h4><p>Referencia para limpieza de tapizados en tela; no contempla cuero, sintéticos ni reparación de daños.</p><h4>Condiciones</h4><p>La referencia varía según tamaño y cantidad; manchas y olores profundos pueden persistir.</p><h4>Recomendaciones</h4><p>Ventila el lugar y muestra las áreas que requieren atención.</p></details><a class="boton" href="#cotizar" data-servicio="Sofá o mueble tapizado">Cotizar sofás</a></div></article>
+          <article class="servicio"><div class="foto"><img src="/assets/colchon-ilustrativo.jpg" alt="" loading="lazy"></div><div class="cuerpo"><h3>Colchones</h3><p>Cuéntanos el tamaño y las manchas o zonas que te interesa atender.</p><div class="precio"><span>Precio de referencia</span><strong>$114.400</strong><small>Sencillo</small><small>Doble o semidoble: $124.400</small><small>Queen: $134.400</small></div><details class="condiciones"><summary>Ver condiciones</summary><h4>Inclusiones y exclusiones</h4><p>Referencia para limpieza de colchones; no incluye reparación, cabeceros ni eliminación garantizada de olores o manchas difíciles.</p><h4>Condiciones</h4><p>La referencia cambia según tamaño y cantidad; el secado depende de la ventilación y puede tardar varias horas.</p><h4>Recomendaciones</h4><p>Indica tamaño, estado y manchas; deja el colchón en un lugar ventilado.</p></details><a class="boton" href="#cotizar" data-servicio="Colchón">Cotizar colchones</a></div></article>
+          <article class="servicio"><div class="foto"><img src="/assets/silla-ilustrativa.jpg" alt="" loading="lazy"></div><div class="cuerpo"><h3>Sillas de comedor</h3><p>Comparte la cantidad de sillas y una foto donde se vea la tela.</p><div class="precio"><span>Precio de referencia</span><strong>$114.400</strong><small>4 sillas tapizadas</small></div><details class="condiciones"><summary>Ver condiciones</summary><h4>Inclusiones y exclusiones</h4><p>Referencia para sillas tapizadas en tela; excluye cuero, sintéticos, estructuras y reparación.</p><h4>Condiciones</h4><p>La cantidad y el tamaño afectan el valor; las manchas u olores pueden no desaparecer por completo.</p><h4>Recomendaciones</h4><p>Cuenta las sillas y comparte fotos claras de las superficies.</p></details><a class="boton" href="#cotizar" data-servicio="Sillas de comedor">Cotizar sillas</a></div></article>
+          <article class="servicio"><div class="foto"><img src="/assets/persiana-ilustrativa.jpg" alt="" loading="lazy"></div><div class="cuerpo"><h3>Persianas</h3><p>Describe el tipo, su tamaño aproximado y el estado actual.</p><div class="precio"><span>Precio de referencia</span><strong>$114.400</strong><small>Según tamaño y tipo</small></div><details class="condiciones"><summary>Ver condiciones</summary><h4>Inclusiones y exclusiones</h4><p>La limpieza aplica a determinados tipos de persianas; se revisa el material antes de confirmar el servicio.</p><h4>Condiciones</h4><p>Es necesario identificar el material, el ancho y la altura; se revisa la compatibilidad antes de confirmar.</p><h4>Recomendaciones</h4><p>Envía fotos de la persiana y sus medidas, y despeja el área.</p></details><a class="boton" href="#cotizar" data-servicio="Persianas">Cotizar persianas</a></div></article>
+          <article class="servicio"><div class="foto"><img src="/assets/vehiculo-ilustrativo.jpg" alt="" loading="lazy"></div><div class="cuerpo"><h3>Interiores de vehículos</h3><p>Cuéntanos qué partes deseas cotizar y envía fotos de las superficies.</p><div class="precio"><span>Precio de referencia</span><strong>$228.800</strong><small>Según tamaño y tipo</small></div><details class="condiciones"><summary>Ver condiciones</summary><h4>Inclusiones y exclusiones</h4><p>Referencia para aspirado y tapicería interior en tela; excluye lavado exterior, ventanas y techo.</p><h4>Condiciones</h4><p>Solicita acceso a electricidad, agua y espacio para el equipo; el secado varía según la ventilación.</p><h4>Recomendaciones</h4><p>Retira objetos personales y permite ventilar el vehículo después del servicio.</p></details><a class="boton" href="#cotizar" data-servicio="Interior de vehículo">Cotizar vehículo</a></div></article>
+          <article class="servicio"><div class="foto"><img src="/assets/tapetes-ilustrativo.jpg" alt="" loading="lazy"></div><div class="cuerpo"><h3>Limpieza de tapetes</h3><p>Lavado a domicilio de tapetes removibles de fibra sintética. Indícanos las medidas y comparte fotos para cotizar.</p><div class="precio"><span>Precio de referencia</span><strong>$114.400</strong><small>140 × 160 cm</small><small>160 × 220 cm: $134.400</small></div><details class="condiciones"><summary>Ver condiciones</summary><h4>Inclusiones y exclusiones</h4><p>Referencia para tapetes removibles de fibra sintética; excluye alfombras fijas, fibras naturales o delicadas y reparación.</p><h4>Condiciones</h4><p>Atendemos en Bogotá y alrededores urbanos, excepto fincas. Confirma medidas y disponibilidad al cotizar; las manchas u olores profundos pueden permanecer.</p><h4>Recomendaciones</h4><p>Ten agua limpia disponible y procura un espacio ventilado; el secado puede variar entre 4 y 8 horas.</p></details><a class="boton" href="#cotizar" data-servicio="Limpieza de tapetes">Cotizar tapetes</a></div></article>
+          <article class="servicio"><div class="foto"><img src="/assets/limpieza-cortinas-ilustrativo.jpg" alt="" loading="lazy"></div><div class="cuerpo"><h3>Limpieza de cortinas</h3><p>Indícanos el tipo de cortina, sus medidas y envíanos fotos para revisar tu solicitud.</p><div class="precio"><span>Precio de referencia</span><strong>$114.400</strong><small>Según tamaño y tipo</small></div><details class="condiciones"><summary>Ver condiciones</summary><h4>Inclusiones y exclusiones</h4><p>La referencia contempla ciertos tipos de persianas y excluye tela, bambú, fibras naturales y reparaciones; se verifica cada caso.</p><h4>Condiciones</h4><p>El valor depende del ancho y la altura; confirma material, acceso eléctrico y disponibilidad.</p><h4>Recomendaciones</h4><p>Mide el ancho total, envía fotos y despeja el acceso a las ventanas.</p></details><a class="boton" href="#cotizar" data-servicio="Limpieza de cortinas">Cotizar limpieza</a></div></article>
         </div>
         <p class="nota-precio"><strong>Importante:</strong> el precio puede variar según el tamaño, el estado, los materiales y la dificultad del trabajo. Te confirmamos el valor antes de realizar el servicio.</p>
-      </div>
-    </section>
+    </div></section>
 
-    <section class="servicios" id="instalaciones"><div class="envoltura"><div class="encabezado"><div class="sobrelinea">Más servicios para tu hogar</div><h2>Armado de clósets e instalación de televisores</h2><p>Armamos clósets y muebles para el hogar de forma cuidadosa, organizada y segura, e instalamos televisores en pared o mueble verificando su nivelación y ubicación adecuada. Las imágenes son ilustrativas.</p></div><div class="grid-servicios">
-          <article class="servicio"><div class="servicio-visual"><img src="/assets/cuadros-espejos-ilustrativo.jpg" alt="" loading="lazy"></div><div class="servicio-cuerpo"><h3>Instalación de cuadros y espejos</h3><p>Cuéntanos cuántas piezas deseas instalar y comparte fotos del lugar.</p><div class="servicio-referencia"><p class="precio-referencia"><span>Precio de referencia</span><strong>$75.000</strong><small>Según tamaño y tipo</small></p><details class="mas-detalles"><summary>Ver condiciones del servicio</summary><details><summary>Inclusiones y exclusiones</summary><p>Referencia de instalación de hasta cinco piezas; no contempla soportes especiales, resane ni transporte de piezas.</p></details><details><summary>Condiciones</summary><p>En la referencia cada pieza pesa hasta 15 kg; informa si hay tuberías o cables y confirma disponibilidad.</p></details><details><summary>Recomendaciones</summary><p>Ten listas las piezas y herrajes; identifica el material de la pared y despeja la zona.</p></details></details></div><a href="#cotizar" data-servicio="Instalación de cuadros y espejos">Cotizar instalación</a></div></article>
-          <article class="servicio"><div class="servicio-visual"><img src="/assets/estanterias-ilustrativo.jpg" alt="" loading="lazy"></div><div class="servicio-cuerpo"><h3>Estanterías y tendederos</h3><p>Describe qué deseas instalar y envíanos fotos de la pared y las piezas.</p><div class="servicio-referencia"><p class="precio-referencia"><span>Precio de referencia</span><strong>$75.000</strong><small>Según tamaño y tipo</small></p><details class="mas-detalles"><summary>Ver condiciones del servicio</summary><details><summary>Inclusiones y exclusiones</summary><p>Referencia de instalación de hasta tres unidades; no incluye materiales ni armado de muebles completamente desarmados.</p></details><details><summary>Condiciones</summary><p>La referencia contempla altura máxima de 2,5 m y requiere verificar la capacidad de la pared.</p></details><details><summary>Recomendaciones</summary><p>Indica el tipo de pared, ubicación de tuberías y deja el área despejada.</p></details></details></div><a href="#cotizar" data-servicio="Instalación de estanterías y tendederos">Cotizar instalación</a></div></article>
-          <article class="servicio"><div class="servicio-visual"><img src="/assets/instalacion-cortinas-ilustrativo.jpg" alt="" loading="lazy"></div><div class="servicio-cuerpo"><h3>Instalación de cortinas</h3><p>Indica cuántas cortinas deseas instalar y comparte una foto de la ventana.</p><div class="servicio-referencia"><p class="precio-referencia"><span>Precio de referencia</span><strong>$65.000</strong><small>Según tamaño y tipo</small></p><details class="mas-detalles"><summary>Ver condiciones del servicio</summary><details><summary>Inclusiones y exclusiones</summary><p>Referencia para montar soportes y rieles; no incluye suministro de cortinas, recortes ni automatización.</p></details><details><summary>Condiciones</summary><p>La ventana debe estar despejada y los artículos listos; informa sobre tuberías o ductos cercanos.</p></details><details><summary>Recomendaciones</summary><p>Comparte las medidas, el tipo de pared y fotos de los soportes.</p></details></details></div><a href="#cotizar" data-servicio="Instalación de cortinas">Cotizar instalación</a></div></article>
-          <article class="servicio"><div class="servicio-visual"><img src="/assets/armado-muebles-ilustrativo.jpg" alt="" loading="lazy"></div><div class="servicio-cuerpo"><h3>Armado de clósets y muebles</h3><p>Armamos clósets y muebles para el hogar de forma cuidadosa, organizada y segura. Comparte fotos o la referencia del producto.</p><div class="servicio-referencia"><p class="precio-referencia"><span>Precio de referencia</span><strong>$100.000</strong><small>Según tamaño y tipo</small></p><details class="mas-detalles"><summary>Ver condiciones del servicio</summary><details><summary>Inclusiones y exclusiones</summary><p>Referencia para armar muebles listos para ensamblar; no incluye piezas faltantes, cortes ni desarme de muebles existentes.</p></details><details><summary>Condiciones</summary><p>Se requiere el mueble completo y espacio despejado; confirma el tamaño antes de cotizar.</p></details><details><summary>Recomendaciones</summary><p>Revisa las piezas, conserva el manual e informa si el mueble requiere anclaje.</p></details></details></div><a href="#cotizar" data-servicio="Armado de muebles">Cotizar armado</a></div></article>
-          <article class="servicio"><div class="servicio-visual"><img src="/assets/montaje-televisor-ilustrativo.jpg" alt="" loading="lazy"></div><div class="servicio-cuerpo"><h3>Instalación de televisores</h3><p>Instalamos televisores en pared o mueble, verificando su nivelación y ubicación adecuada. Indica el tamaño y si tienes el soporte.</p><div class="servicio-referencia"><p class="precio-referencia"><span>Precio de referencia</span><strong>$65.000</strong><small>Según tamaño y tipo</small></p><details class="mas-detalles"><summary>Ver condiciones del servicio</summary><details><summary>Inclusiones y exclusiones</summary><p>Referencia para montaje de soportes; no incluye materiales, ranuras en pared ni configuración de aplicaciones.</p></details><details><summary>Condiciones</summary><p>La referencia contempla hasta dos soportes de televisores de hasta 55 pulgadas y altura hasta 2 m; consulta otros casos.</p></details><details><summary>Recomendaciones</summary><p>Ten el soporte y sus piezas listos e informa el tipo de pared y la ubicación de tuberías.</p></details></details></div><a href="#cotizar" data-servicio="Montaje de televisores">Cotizar instalación</a></div></article>
-        </div></div></section>
-
-    <section id="proceso">
-      <div class="envoltura proceso">
-        <div class="encabezado"><div class="sobrelinea">Cómo funciona</div><h2>Así de fácil es solicitar tu servicio.</h2><p>No necesitas conocer términos técnicos. Una descripción sencilla y unas fotos nítidas son un buen comienzo.</p></div>
-        <div class="pasos cinco">
-          <article class="paso"><div class="paso-num">1</div><div><h3>Contáctanos por WhatsApp</h3><p>Escríbenos y cuéntanos qué servicio necesitas.</p></div></article>
-          <article class="paso"><div class="paso-num">2</div><div><h3>Envíanos fotografías y la ubicación</h3><p>Fotos del mueble, clóset o televisor y el barrio o municipio del servicio.</p></div></article>
-          <article class="paso"><div class="paso-num">3</div><div><h3>Te damos una cotización</h3><p>Con disponibilidad y precio aproximado.</p></div></article>
-          <article class="paso"><div class="paso-num">4</div><div><h3>Agendamos la visita</h3><p>Elegimos juntos el día y la hora.</p></div></article>
-          <article class="paso"><div class="paso-num">5</div><div><h3>Realizamos el trabajo</h3><p>Llegamos a tu domicilio y hacemos el servicio con cuidado.</p></div></article>
+    <section id="instalaciones"><div class="envoltura">
+        <div class="encabezado"><h2>Armado de clósets e instalación de televisores</h2><p>Armamos clósets y muebles para el hogar de forma cuidadosa, organizada y segura, e instalamos televisores en pared o mueble verificando su nivelación y ubicación adecuada. Las imágenes son ilustrativas.</p></div>
+        <div class="rejilla tres">
+          <article class="servicio ancha"><div class="foto"><img src="/assets/armado-muebles-ilustrativo.jpg" alt="" loading="lazy"></div><div class="cuerpo"><h3>Armado de clósets y muebles</h3><p>Armamos clósets y muebles para el hogar de forma cuidadosa, organizada y segura. Comparte fotos o la referencia del producto.</p><div class="precio"><span>Precio de referencia</span><strong>$100.000</strong><small>Según tamaño y tipo</small></div><details class="condiciones"><summary>Ver condiciones</summary><h4>Inclusiones y exclusiones</h4><p>Referencia para armar muebles listos para ensamblar; no incluye piezas faltantes, cortes ni desarme de muebles existentes.</p><h4>Condiciones</h4><p>Se requiere el mueble completo y espacio despejado; confirma el tamaño antes de cotizar.</p><h4>Recomendaciones</h4><p>Revisa las piezas, conserva el manual e informa si el mueble requiere anclaje.</p></details><a class="boton" href="#cotizar" data-servicio="Armado de muebles">Cotizar armado</a></div></article>
+          <article class="servicio"><div class="foto"><img src="/assets/montaje-televisor-ilustrativo.jpg" alt="" loading="lazy"></div><div class="cuerpo"><h3>Instalación de televisores</h3><p>Instalamos televisores en pared o mueble, verificando su nivelación y ubicación adecuada. Indica el tamaño y si tienes el soporte.</p><div class="precio"><span>Precio de referencia</span><strong>$65.000</strong><small>Según tamaño y tipo</small></div><details class="condiciones"><summary>Ver condiciones</summary><h4>Inclusiones y exclusiones</h4><p>Referencia para montaje de soportes; no incluye materiales, ranuras en pared ni configuración de aplicaciones.</p><h4>Condiciones</h4><p>La referencia contempla hasta dos soportes de televisores de hasta 55 pulgadas y altura hasta 2 m; consulta otros casos.</p><h4>Recomendaciones</h4><p>Ten el soporte y sus piezas listos e informa el tipo de pared y la ubicación de tuberías.</p></details><a class="boton" href="#cotizar" data-servicio="Montaje de televisores">Cotizar instalación</a></div></article>
+          <article class="servicio"><div class="foto"><img src="/assets/cuadros-espejos-ilustrativo.jpg" alt="" loading="lazy"></div><div class="cuerpo"><h3>Instalación de cuadros y espejos</h3><p>Cuéntanos cuántas piezas deseas instalar y comparte fotos del lugar.</p><div class="precio"><span>Precio de referencia</span><strong>$75.000</strong><small>Según tamaño y tipo</small></div><details class="condiciones"><summary>Ver condiciones</summary><h4>Inclusiones y exclusiones</h4><p>Referencia de instalación de hasta cinco piezas; no contempla soportes especiales, resane ni transporte de piezas.</p><h4>Condiciones</h4><p>En la referencia cada pieza pesa hasta 15 kg; informa si hay tuberías o cables y confirma disponibilidad.</p><h4>Recomendaciones</h4><p>Ten listas las piezas y herrajes; identifica el material de la pared y despeja la zona.</p></details><a class="boton" href="#cotizar" data-servicio="Instalación de cuadros y espejos">Cotizar instalación</a></div></article>
+          <article class="servicio"><div class="foto"><img src="/assets/estanterias-ilustrativo.jpg" alt="" loading="lazy"></div><div class="cuerpo"><h3>Estanterías y tendederos</h3><p>Describe qué deseas instalar y envíanos fotos de la pared y las piezas.</p><div class="precio"><span>Precio de referencia</span><strong>$75.000</strong><small>Según tamaño y tipo</small></div><details class="condiciones"><summary>Ver condiciones</summary><h4>Inclusiones y exclusiones</h4><p>Referencia de instalación de hasta tres unidades; no incluye materiales ni armado de muebles completamente desarmados.</p><h4>Condiciones</h4><p>La referencia contempla altura máxima de 2,5 m y requiere verificar la capacidad de la pared.</p><h4>Recomendaciones</h4><p>Indica el tipo de pared, ubicación de tuberías y deja el área despejada.</p></details><a class="boton" href="#cotizar" data-servicio="Instalación de estanterías y tendederos">Cotizar instalación</a></div></article>
+          <article class="servicio"><div class="foto"><img src="/assets/instalacion-cortinas-ilustrativo.jpg" alt="" loading="lazy"></div><div class="cuerpo"><h3>Instalación de cortinas</h3><p>Indica cuántas cortinas deseas instalar y comparte una foto de la ventana.</p><div class="precio"><span>Precio de referencia</span><strong>$65.000</strong><small>Según tamaño y tipo</small></div><details class="condiciones"><summary>Ver condiciones</summary><h4>Inclusiones y exclusiones</h4><p>Referencia para montar soportes y rieles; no incluye suministro de cortinas, recortes ni automatización.</p><h4>Condiciones</h4><p>La ventana debe estar despejada y los artículos listos; informa sobre tuberías o ductos cercanos.</p><h4>Recomendaciones</h4><p>Comparte las medidas, el tipo de pared y fotos de los soportes.</p></details><a class="boton" href="#cotizar" data-servicio="Instalación de cortinas">Cotizar instalación</a></div></article>
         </div>
-      </div>
-    </section>
+    </div></section>
 
-    <section class="cotizador" id="cotizar">
-      <div class="envoltura cotizador-grid">
-        <div class="encabezado"><div class="sobrelinea">Contacto</div><h2>Solicita tu cotización</h2><p>Cuéntanos qué servicio necesitas. Envíanos fotografías del mueble, clóset o televisor y te responderemos con disponibilidad y precio aproximado.</p><ul class="datos-contacto"><li><strong>WhatsApp y llamadas:</strong> <a href="https://wa.me/573238000513" target="_blank" rel="noopener noreferrer">+57 323 800 0513</a></li><li><strong>Zona de atención:</strong> Bogotá (zona urbana de todas las localidades) y cascos urbanos de Soacha, Chía, Cajicá, Cota, Funza, Mosquera, Madrid y otros municipios cercanos. No atendemos fincas ni zonas rurales.</li><li><strong>Horario:</strong> cotizaciones por WhatsApp las 24 horas; otros asuntos de 7:00 a. m. a 5:00 p. m.</li></ul><div class="nota-privacidad">Esta página no guarda los datos. Al continuar, el texto se comparte con WhatsApp para precargar el mensaje; revísalo y decide si lo envías.</div></div>
+    <section class="porque oscuro"><div class="envoltura"><h2>Trabajo cuidadoso y precios claros</h2><ul><li><svg class="icono" aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Atención a domicilio</li><li><svg class="icono" aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Trabajo responsable y cuidadoso</li><li><svg class="icono" aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Precios claros antes de realizar el servicio</li><li><svg class="icono" aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Puntualidad y buena atención</li><li><svg class="icono" aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Cotización por fotografías o WhatsApp</li><li><svg class="icono" aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Servicio para hogares, oficinas y negocios</li></ul></div></section>
+
+    <section id="proceso"><div class="envoltura">
+        <div class="encabezado"><h2>Así de fácil es solicitar tu servicio</h2><p>No necesitas conocer términos técnicos. Una descripción sencilla y unas fotos nítidas son un buen comienzo.</p></div>
+        <ol class="pasos"><li><b aria-hidden="true">1</b><h3>Contáctanos por WhatsApp</h3><p>Escríbenos y cuéntanos qué servicio necesitas.</p></li><li><b aria-hidden="true">2</b><h3>Envíanos fotografías y la ubicación</h3><p>Fotos del mueble, clóset o televisor y el barrio o municipio del servicio.</p></li><li><b aria-hidden="true">3</b><h3>Te damos una cotización</h3><p>Con disponibilidad y precio aproximado.</p></li><li><b aria-hidden="true">4</b><h3>Agendamos la visita</h3><p>Elegimos juntos el día y la hora.</p></li><li><b aria-hidden="true">5</b><h3>Realizamos el trabajo</h3><p>Llegamos a tu domicilio y hacemos el servicio con cuidado.</p></li></ol>
+    </div></section>
+
+    <section id="zonas"><div class="envoltura zonas">
+        <div class="encabezado"><h2>Vamos a tu casa, oficina o negocio</h2><p>Atendemos la zona urbana de todas las localidades de Bogotá y los cascos urbanos de municipios cercanos.</p></div>
+        <div><ul class="lugares"><li>Bogotá</li><li>Soacha</li><li>Chía</li><li>Cajicá</li><li>Cota</li><li>Funza</li><li>Mosquera</li><li>Madrid</li></ul><p><strong>En Bogotá y Soacha el transporte está incluido.</strong> En otras zonas urbanas te informamos el costo en la cotización.</p><p>¿Tu municipio no está en la lista? Escríbenos y confirmamos. No atendemos fincas ni zonas rurales.</p></div>
+    </div></section>
+
+    <section id="cotizar"><div class="envoltura cotizador">
+        <div class="encabezado"><h2>Solicita tu cotización</h2><p>Cuéntanos qué servicio necesitas. Envíanos fotografías del mueble, clóset o televisor y te responderemos con disponibilidad y precio aproximado.</p>
+          <dl class="contacto"><div><dt>WhatsApp y llamadas</dt><dd><a href="https://wa.me/573238000513" target="_blank" rel="noopener noreferrer">+57 323 800 0513</a></dd></div><div><dt>Horario</dt><dd>Cotizaciones por WhatsApp las 24 horas. Otros asuntos de 7:00 a. m. a 5:00 p. m.</dd></div></dl>
+          <p class="privacidad">Esta página no guarda los datos del formulario. Al continuar, el texto se comparte con WhatsApp para precargar el mensaje; revísalo y decide si lo envías.</p></div>
         <form class="formulario" id="formCotizacion">
           <label for="nombre">¿Cómo te llamas?</label><input id="nombre" name="nombre" autocomplete="name" maxlength="100" pattern=".*\S.*" title="Escribe tu nombre, no solo espacios." required>
-          <fieldset class="servicios-elegidos" aria-describedby="ayudaServicios">
-            <legend>¿Qué deseas cotizar? <span style="font-weight:400;color:#5d6b63">(puedes elegir varios)</span></legend>
-            <div class="opciones-servicio" id="opcionesServicio">
-              <label class="opcion-servicio"><input type="checkbox" name="servicio" value="Sofá o mueble tapizado"><span>Sofá o mueble tapizado</span></label>
-              <label class="opcion-servicio"><input type="checkbox" name="servicio" value="Colchón"><span>Colchón</span></label>
-              <label class="opcion-servicio"><input type="checkbox" name="servicio" value="Sillas de comedor"><span>Sillas de comedor</span></label>
-              <label class="opcion-servicio"><input type="checkbox" name="servicio" value="Persianas"><span>Persianas</span></label>
-              <label class="opcion-servicio"><input type="checkbox" name="servicio" value="Interior de vehículo"><span>Interior de vehículo</span></label>
-              <label class="opcion-servicio"><input type="checkbox" name="servicio" value="Limpieza de tapetes"><span>Limpieza de tapetes</span></label>
-              <label class="opcion-servicio"><input type="checkbox" name="servicio" value="Limpieza de cortinas"><span>Limpieza de cortinas</span></label>
-              <label class="opcion-servicio"><input type="checkbox" name="servicio" value="Instalación de cuadros y espejos"><span>Instalación de cuadros y espejos</span></label>
-              <label class="opcion-servicio"><input type="checkbox" name="servicio" value="Instalación de estanterías y tendederos"><span>Estanterías y tendederos</span></label>
-              <label class="opcion-servicio"><input type="checkbox" name="servicio" value="Instalación de cortinas"><span>Instalación de cortinas</span></label>
-              <label class="opcion-servicio"><input type="checkbox" name="servicio" value="Armado de muebles"><span>Armado de clósets y muebles</span></label>
-              <label class="opcion-servicio"><input type="checkbox" name="servicio" value="Montaje de televisores"><span>Instalación de televisores</span></label>
-              <label class="opcion-servicio"><input type="checkbox" name="servicio" value="Otro tipo de mueble" id="otroTipo"><span>Otro servicio</span></label>
+          <fieldset class="elegidos" aria-describedby="ayudaServicios">
+            <legend>¿Qué deseas cotizar? <span class="opcional">(puedes elegir varios)</span></legend>
+            <div class="opciones" id="opcionesServicio">
+              <label class="opcion"><input type="checkbox" name="servicio" value="Sofá o mueble tapizado"><span>Sofá o mueble tapizado</span></label>
+              <label class="opcion"><input type="checkbox" name="servicio" value="Colchón"><span>Colchón</span></label>
+              <label class="opcion"><input type="checkbox" name="servicio" value="Sillas de comedor"><span>Sillas de comedor</span></label>
+              <label class="opcion"><input type="checkbox" name="servicio" value="Persianas"><span>Persianas</span></label>
+              <label class="opcion"><input type="checkbox" name="servicio" value="Interior de vehículo"><span>Interior de vehículo</span></label>
+              <label class="opcion"><input type="checkbox" name="servicio" value="Limpieza de tapetes"><span>Limpieza de tapetes</span></label>
+              <label class="opcion"><input type="checkbox" name="servicio" value="Limpieza de cortinas"><span>Limpieza de cortinas</span></label>
+              <label class="opcion"><input type="checkbox" name="servicio" value="Instalación de cuadros y espejos"><span>Instalación de cuadros y espejos</span></label>
+              <label class="opcion"><input type="checkbox" name="servicio" value="Instalación de estanterías y tendederos"><span>Estanterías y tendederos</span></label>
+              <label class="opcion"><input type="checkbox" name="servicio" value="Instalación de cortinas"><span>Instalación de cortinas</span></label>
+              <label class="opcion"><input type="checkbox" name="servicio" value="Armado de muebles"><span>Armado de clósets y muebles</span></label>
+              <label class="opcion"><input type="checkbox" name="servicio" value="Montaje de televisores"><span>Instalación de televisores</span></label>
+              <label class="opcion"><input type="checkbox" name="servicio" value="Otro tipo de mueble" id="otroTipo"><span>Otro servicio</span></label>
             </div>
             <div class="otro-servicio" id="otroServicio" hidden>
               <label for="otroDetalle">¿Qué otro servicio necesitas?</label>
@@ -154,26 +292,22 @@
             </div>
             <p class="ayuda" id="ayudaServicios">Selecciona al menos uno. Si necesitas cotizar varios, marca todos los que correspondan.</p>
           </fieldset>
-          <label for="ubicacion">Barrio o municipio <span style="font-weight:400;color:#5d6b63">(opcional)</span></label><input id="ubicacion" name="ubicacion" autocomplete="address-level2" maxlength="100" placeholder="Tu barrio o municipio">
+          <label for="ubicacion">Barrio o municipio <span class="opcional">(opcional)</span></label><input id="ubicacion" name="ubicacion" autocomplete="address-level2" maxlength="100" placeholder="Tu barrio o municipio">
           <label for="detalle">Cantidad y detalles</label><textarea id="detalle" name="detalle" maxlength="800" placeholder="Ej.: sofá de 3 puestos, tela clara, manchas en el asiento"></textarea>
           <p class="ayuda">Para completar la solicitud, adjunta por WhatsApp fotos de las piezas y de los detalles o del lugar del servicio.</p>
-          <button class="boton boton-enviar" type="submit"><svg class="icono-wa" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.2-.2-.4-.3Z"/></svg>Cotizar por WhatsApp</button>
+          <button class="boton wa" type="submit"><svg class="icono" aria-hidden="true" focusable="false"><use href="#i-wa"/></svg>Cotizar por WhatsApp</button>
           <p class="estado" id="estado" role="status" aria-live="polite"></p>
-          <div class="mensaje-preparado" id="mensajePreparado" hidden>
+          <div class="preparado" id="mensajePreparado" hidden>
             <h3>Tu mensaje está preparado</h3>
             <p>Revísalo o cópialo si WhatsApp no se abrió. Este texto no se guarda en la página.</p>
             <label for="solicitudPreparada">Mensaje para WhatsApp</label>
             <textarea id="solicitudPreparada" readonly rows="6"></textarea>
-            <button class="boton secundario" type="button" id="copiarSolicitud">Copiar mensaje</button>
+            <button class="boton claro" type="button" id="copiarSolicitud">Copiar mensaje</button>
           </div>
         </form>
-      </div>
-    </section>
+    </div></section>
 
-    <section class="faq" id="preguntas">
-      <div class="envoltura">
-        <div class="encabezado"><div class="sobrelinea">Antes de escribirnos</div><h2>Preguntas frecuentes</h2></div>
-        <div class="faq-lista">
+    <section class="faq" id="preguntas"><div class="envoltura"><h2>Preguntas frecuentes</h2><div>
           <details><summary>¿Qué fotos debería enviar?</summary><p>Una foto de la pieza completa y otras de sus detalles o del lugar donde necesitas el servicio. Procura usar buena luz y mostrar el tamaño o la cantidad de piezas.</p></details>
           <details><summary>¿Qué información incluyo para cotizar?</summary><p>El servicio que buscas, la cantidad de piezas, sus medidas si las conoces, los detalles y tu barrio o municipio. Puedes describirlo con palabras sencillas.</p></details>
           <details><summary>¿En qué zonas prestan el servicio?</summary><p>Atendemos Bogotá y sus alrededores en zonas urbanas; no prestamos servicio en fincas. Cuéntanos tu ubicación para confirmar la disponibilidad del servicio.</p></details>
@@ -181,15 +315,20 @@
           <details><summary>¿En qué horario atienden?</summary><p>Recibimos solicitudes de cotización por WhatsApp las 24 horas. Para otros asuntos atendemos de 7:00 a. m. a 5:00 p. m.</p></details>
           <details><summary>¿Cómo envío la solicitud?</summary><p>Completa el formulario para preparar un mensaje. Se abrirá el WhatsApp de Shampoo Cleans para que revises el texto y adjuntes las fotos antes de enviarlo.</p></details>
           <details><summary>¿La solicitud queda guardada en esta página?</summary><p>No. Al continuar, WhatsApp recibe el texto para precargar el mensaje. Revisa el destinatario y decide si lo envías; esta página no guarda la solicitud.</p></details>
-        </div>
-      </div>
-    </section>
+        </div></div></section>
 
-    <section id="administracion" class="admin-seccion"><div class="envoltura"><div class="admin-caja"><div><div class="sobrelinea">Acceso para el equipo</div><h2>Administración</h2><p>Abre tu sistema Shampoo Cleans AI desde cualquier lugar. Usa la dirección externa que aparece en la sección Hoy cuando inicias la aplicación con acceso desde la calle.</p><p>La dirección puede cambiar al reiniciar el túnel. El inicio de sesión se realiza en tu sistema y esta página no guarda tu contraseña.</p></div><form id="formAdmin"><label for="direccionAdmin">Dirección externa de administración</label><input id="direccionAdmin" type="url" required placeholder="https://...trycloudflare.com" autocomplete="off"><button class="boton" type="submit">Entrar a administración</button><p id="estadoAdmin" role="status" aria-live="polite"></p></form></div></div></section>
-    <div class="cierre"><div class="envoltura cierre-inner"><h2>¿Listo para contarnos qué servicio necesitas?</h2><div class="acciones"><a class="boton" href="https://wa.me/573238000513" target="_blank" rel="noopener noreferrer"><svg class="icono-wa" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.2-.2-.4-.3Z"/></svg>Cotizar por WhatsApp</a><a class="boton llamar" href="tel:+573238000513">Llamar ahora</a></div></div></div>
+    <section class="cierre oscuro"><img src="/assets/servicio-sofa-ilustrativo.jpg" alt="" loading="lazy"><div class="envoltura"><h2>¿Listo para contarnos qué servicio necesitas?</h2><div class="acciones"><a class="boton wa" href="https://wa.me/573238000513" target="_blank" rel="noopener noreferrer"><svg class="icono" aria-hidden="true" focusable="false"><use href="#i-wa"/></svg>Cotizar por WhatsApp</a><a class="boton borde" href="tel:+573238000513">Llamar ahora</a></div></div></section>
   </main>
-  <a class="contacto-flotante" href="https://wa.me/573238000513" target="_blank" rel="noopener noreferrer" aria-label="Escribir por WhatsApp a Shampoo Cleans"><svg class="icono-wa" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.2-.2-.4-.3Z"/></svg>WhatsApp</a>
-  <footer><div class="envoltura footer-inner"><p><strong>Shampoo Cleans</strong> · Limpieza, instalación y armado para tu hogar. <a href="#administracion">Administración</a></p><p>WhatsApp: <a href="https://wa.me/573238000513" target="_blank" rel="noopener noreferrer">+57 323 800 0513</a><br>Bogotá y alrededores · zonas urbanas<br>Cotizaciones 24 horas · otros asuntos de 7:00 a. m. a 5:00 p. m.</p></div></footer>
+  <a class="flotante" href="https://wa.me/573238000513" target="_blank" rel="noopener noreferrer" aria-label="Escribir por WhatsApp a Shampoo Cleans"><svg class="icono" aria-hidden="true" focusable="false"><use href="#i-wa"/></svg></a>
+  <footer class="oscuro"><div class="envoltura">
+    <div class="pie">
+      <div><a class="marca" href="#inicio"><img src="/favicon.svg" alt="" width="40" height="40">Shampoo Cleans</a><p>Limpieza, instalación y armado para tu hogar.</p></div>
+      <div><h3>Limpieza</h3><ul><li><a href="#cotizar" data-servicio="Sofá o mueble tapizado">Sofás</a></li><li><a href="#cotizar" data-servicio="Colchón">Colchones</a></li><li><a href="#cotizar" data-servicio="Sillas de comedor">Sillas</a></li><li><a href="#cotizar" data-servicio="Persianas">Persianas</a></li><li><a href="#cotizar" data-servicio="Interior de vehículo">Vehículos</a></li><li><a href="#cotizar" data-servicio="Limpieza de tapetes">Tapetes</a></li><li><a href="#cotizar" data-servicio="Limpieza de cortinas">Cortinas</a></li></ul></div>
+      <div><h3>Instalación y armado</h3><ul><li><a href="#cotizar" data-servicio="Armado de muebles">Clósets y muebles</a></li><li><a href="#cotizar" data-servicio="Montaje de televisores">Televisores</a></li><li><a href="#cotizar" data-servicio="Instalación de cortinas">Cortinas</a></li><li><a href="#cotizar" data-servicio="Instalación de cuadros y espejos">Cuadros y espejos</a></li><li><a href="#cotizar" data-servicio="Instalación de estanterías y tendederos">Estanterías</a></li></ul></div>
+      <div><h3>Contacto</h3><p><a href="https://wa.me/573238000513" target="_blank" rel="noopener noreferrer">WhatsApp +57 323 800 0513</a><br>Bogotá y alrededores, zonas urbanas<br>Cotizaciones 24 horas<br>Otros asuntos de 7:00 a. m. a 5:00 p. m.</p></div>
+    </div>
+    <details class="admin" id="administracion"><summary>Administración (acceso para el equipo)</summary><div class="admin-caja"><div><p>Abre tu sistema Shampoo Cleans AI desde cualquier lugar. Usa la dirección externa que aparece en la sección Hoy cuando inicias la aplicación con acceso desde la calle.</p><p>La dirección puede cambiar al reiniciar el túnel. El inicio de sesión se realiza en tu sistema y esta página no guarda tu contraseña.</p></div><form id="formAdmin"><label for="direccionAdmin">Dirección externa de administración</label><input id="direccionAdmin" type="url" required placeholder="https://...trycloudflare.com" autocomplete="off"><button class="boton" type="submit">Entrar a administración</button><p id="estadoAdmin" role="status" aria-live="polite"></p></form></div></details>
+  </div></footer>
   <script>
     document.getElementById("formAdmin").addEventListener("submit", event => {
       event.preventDefault();
@@ -272,6 +411,25 @@
         estado.textContent = "Mensaje seleccionado. Cópialo con el menú de tu dispositivo o con Ctrl+C y pégalo en WhatsApp.";
       }
     });
+
+    const menu = document.getElementById("menu");
+    const enlaces = document.getElementById("enlaces");
+    function abrirMenu(abierto) {
+      enlaces.classList.toggle("abierto", abierto);
+      menu.setAttribute("aria-expanded", String(abierto));
+    }
+    menu.addEventListener("click", () => abrirMenu(!enlaces.classList.contains("abierto")));
+    enlaces.addEventListener("click", event => { if (event.target.closest("a")) abrirMenu(false); });
+    document.addEventListener("keydown", event => {
+      if (event.key === "Escape" && enlaces.classList.contains("abierto")) { abrirMenu(false); menu.focus(); }
+    });
+    const administracion = document.getElementById("administracion");
+    function mostrarAdministracion() {
+      if (location.hash === "#administracion") { administracion.open = true; administracion.scrollIntoView(); }
+    }
+    document.querySelectorAll('a[href="#administracion"]').forEach(enlace => enlace.addEventListener("click", () => { administracion.open = true; }));
+    window.addEventListener("hashchange", mostrarAdministracion);
+    mostrarAdministracion();
   </script>
 </body>
 </html>
